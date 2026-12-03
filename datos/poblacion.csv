@@ -1,0 +1,1891 @@
+codigo_provincia,provincia,codigo_canton,canton,grupo_edad,anio,sexo,habitantes,clase_cifra
+01,Azuay,0101,Cuenca,0 - 4,2022,Hombre,24320,estimación
+01,Azuay,0101,Cuenca,0 - 4,2022,Mujer,23139,estimación
+01,Azuay,0101,Cuenca,0 - 4,2023,Hombre,23968,proyección
+01,Azuay,0101,Cuenca,0 - 4,2023,Mujer,22750,proyección
+01,Azuay,0101,Cuenca,0 - 4,2024,Hombre,23589,proyección
+01,Azuay,0101,Cuenca,0 - 4,2024,Mujer,22382,proyección
+01,Azuay,0101,Cuenca,5 - 9,2022,Hombre,26885,estimación
+01,Azuay,0101,Cuenca,5 - 9,2022,Mujer,25889,estimación
+01,Azuay,0101,Cuenca,5 - 9,2023,Hombre,26614,proyección
+01,Azuay,0101,Cuenca,5 - 9,2023,Mujer,25604,proyección
+01,Azuay,0101,Cuenca,5 - 9,2024,Hombre,26326,proyección
+01,Azuay,0101,Cuenca,5 - 9,2024,Mujer,25281,proyección
+01,Azuay,0101,Cuenca,10 - 14,2022,Hombre,26635,estimación
+01,Azuay,0101,Cuenca,10 - 14,2022,Mujer,26004,estimación
+01,Azuay,0101,Cuenca,10 - 14,2023,Hombre,26804,proyección
+01,Azuay,0101,Cuenca,10 - 14,2023,Mujer,26253,proyección
+01,Azuay,0101,Cuenca,10 - 14,2024,Hombre,26902,proyección
+01,Azuay,0101,Cuenca,10 - 14,2024,Mujer,26412,proyección
+01,Azuay,0101,Cuenca,15 - 19,2022,Hombre,25238,estimación
+01,Azuay,0101,Cuenca,15 - 19,2022,Mujer,24913,estimación
+01,Azuay,0101,Cuenca,15 - 19,2023,Hombre,25392,proyección
+01,Azuay,0101,Cuenca,15 - 19,2023,Mujer,25142,proyección
+01,Azuay,0101,Cuenca,15 - 19,2024,Hombre,25597,proyección
+01,Azuay,0101,Cuenca,15 - 19,2024,Mujer,25475,proyección
+01,Azuay,0101,Cuenca,20 - 24,2022,Hombre,26233,estimación
+01,Azuay,0101,Cuenca,20 - 24,2022,Mujer,25694,estimación
+01,Azuay,0101,Cuenca,20 - 24,2023,Hombre,25853,proyección
+01,Azuay,0101,Cuenca,20 - 24,2023,Mujer,25277,proyección
+01,Azuay,0101,Cuenca,20 - 24,2024,Hombre,25627,proyección
+01,Azuay,0101,Cuenca,20 - 24,2024,Mujer,25135,proyección
+01,Azuay,0101,Cuenca,25 - 29,2022,Hombre,27815,estimación
+01,Azuay,0101,Cuenca,25 - 29,2022,Mujer,27401,estimación
+01,Azuay,0101,Cuenca,25 - 29,2023,Hombre,27352,proyección
+01,Azuay,0101,Cuenca,25 - 29,2023,Mujer,26760,proyección
+01,Azuay,0101,Cuenca,25 - 29,2024,Hombre,26853,proyección
+01,Azuay,0101,Cuenca,25 - 29,2024,Mujer,26197,proyección
+01,Azuay,0101,Cuenca,30 - 34,2022,Hombre,26615,estimación
+01,Azuay,0101,Cuenca,30 - 34,2022,Mujer,27506,estimación
+01,Azuay,0101,Cuenca,30 - 34,2023,Hombre,26797,proyección
+01,Azuay,0101,Cuenca,30 - 34,2023,Mujer,27449,proyección
+01,Azuay,0101,Cuenca,30 - 34,2024,Hombre,26898,proyección
+01,Azuay,0101,Cuenca,30 - 34,2024,Mujer,27337,proyección
+01,Azuay,0101,Cuenca,35 - 39,2022,Hombre,23617,estimación
+01,Azuay,0101,Cuenca,35 - 39,2022,Mujer,25142,estimación
+01,Azuay,0101,Cuenca,35 - 39,2023,Hombre,23984,proyección
+01,Azuay,0101,Cuenca,35 - 39,2023,Mujer,25645,proyección
+01,Azuay,0101,Cuenca,35 - 39,2024,Hombre,24296,proyección
+01,Azuay,0101,Cuenca,35 - 39,2024,Mujer,26046,proyección
+01,Azuay,0101,Cuenca,40 - 44,2022,Hombre,19561,estimación
+01,Azuay,0101,Cuenca,40 - 44,2022,Mujer,20521,estimación
+01,Azuay,0101,Cuenca,40 - 44,2023,Hombre,20165,proyección
+01,Azuay,0101,Cuenca,40 - 44,2023,Mujer,21281,proyección
+01,Azuay,0101,Cuenca,40 - 44,2024,Hombre,20820,proyección
+01,Azuay,0101,Cuenca,40 - 44,2024,Mujer,22146,proyección
+01,Azuay,0101,Cuenca,45 - 49,2022,Hombre,15869,estimación
+01,Azuay,0101,Cuenca,45 - 49,2022,Mujer,18035,estimación
+01,Azuay,0101,Cuenca,45 - 49,2023,Hombre,16370,proyección
+01,Azuay,0101,Cuenca,45 - 49,2023,Mujer,18203,proyección
+01,Azuay,0101,Cuenca,45 - 49,2024,Hombre,16865,proyección
+01,Azuay,0101,Cuenca,45 - 49,2024,Mujer,18467,proyección
+01,Azuay,0101,Cuenca,50 - 54,2022,Hombre,12459,estimación
+01,Azuay,0101,Cuenca,50 - 54,2022,Mujer,16712,estimación
+01,Azuay,0101,Cuenca,50 - 54,2023,Hombre,12928,proyección
+01,Azuay,0101,Cuenca,50 - 54,2023,Mujer,16955,proyección
+01,Azuay,0101,Cuenca,50 - 54,2024,Hombre,13401,proyección
+01,Azuay,0101,Cuenca,50 - 54,2024,Mujer,17159,proyección
+01,Azuay,0101,Cuenca,55 - 59,2022,Hombre,9612,estimación
+01,Azuay,0101,Cuenca,55 - 59,2022,Mujer,14412,estimación
+01,Azuay,0101,Cuenca,55 - 59,2023,Hombre,10019,proyección
+01,Azuay,0101,Cuenca,55 - 59,2023,Mujer,14844,proyección
+01,Azuay,0101,Cuenca,55 - 59,2024,Hombre,10452,proyección
+01,Azuay,0101,Cuenca,55 - 59,2024,Mujer,15271,proyección
+01,Azuay,0101,Cuenca,60 - 64,2022,Hombre,7829,estimación
+01,Azuay,0101,Cuenca,60 - 64,2022,Mujer,11999,estimación
+01,Azuay,0101,Cuenca,60 - 64,2023,Hombre,7954,proyección
+01,Azuay,0101,Cuenca,60 - 64,2023,Mujer,12214,proyección
+01,Azuay,0101,Cuenca,60 - 64,2024,Hombre,8140,proyección
+01,Azuay,0101,Cuenca,60 - 64,2024,Mujer,12494,proyección
+01,Azuay,0101,Cuenca,65 - 69,2022,Hombre,6722,estimación
+01,Azuay,0101,Cuenca,65 - 69,2022,Mujer,10554,estimación
+01,Azuay,0101,Cuenca,65 - 69,2023,Hombre,6826,proyección
+01,Azuay,0101,Cuenca,65 - 69,2023,Mujer,10711,proyección
+01,Azuay,0101,Cuenca,65 - 69,2024,Hombre,6915,proyección
+01,Azuay,0101,Cuenca,65 - 69,2024,Mujer,10853,proyección
+01,Azuay,0101,Cuenca,70 - 74,2022,Hombre,5150,estimación
+01,Azuay,0101,Cuenca,70 - 74,2022,Mujer,8275,estimación
+01,Azuay,0101,Cuenca,70 - 74,2023,Hombre,5328,proyección
+01,Azuay,0101,Cuenca,70 - 74,2023,Mujer,8546,proyección
+01,Azuay,0101,Cuenca,70 - 74,2024,Hombre,5481,proyección
+01,Azuay,0101,Cuenca,70 - 74,2024,Mujer,8795,proyección
+01,Azuay,0101,Cuenca,75 - 79,2022,Hombre,3409,estimación
+01,Azuay,0101,Cuenca,75 - 79,2022,Mujer,6071,estimación
+01,Azuay,0101,Cuenca,75 - 79,2023,Hombre,3507,proyección
+01,Azuay,0101,Cuenca,75 - 79,2023,Mujer,6202,proyección
+01,Azuay,0101,Cuenca,75 - 79,2024,Hombre,3654,proyección
+01,Azuay,0101,Cuenca,75 - 79,2024,Mujer,6413,proyección
+01,Azuay,0101,Cuenca,80 - 84,2022,Hombre,2256,estimación
+01,Azuay,0101,Cuenca,80 - 84,2022,Mujer,4258,estimación
+01,Azuay,0101,Cuenca,80 - 84,2023,Hombre,2304,proyección
+01,Azuay,0101,Cuenca,80 - 84,2023,Mujer,4311,proyección
+01,Azuay,0101,Cuenca,80 - 84,2024,Hombre,2363,proyección
+01,Azuay,0101,Cuenca,80 - 84,2024,Mujer,4401,proyección
+01,Azuay,0101,Cuenca,85 - 89,2022,Hombre,1160,estimación
+01,Azuay,0101,Cuenca,85 - 89,2022,Mujer,2164,estimación
+01,Azuay,0101,Cuenca,85 - 89,2023,Hombre,1106,proyección
+01,Azuay,0101,Cuenca,85 - 89,2023,Mujer,2027,proyección
+01,Azuay,0101,Cuenca,85 - 89,2024,Hombre,1075,proyección
+01,Azuay,0101,Cuenca,85 - 89,2024,Mujer,1950,proyección
+01,Azuay,0101,Cuenca,90 - 94,2022,Hombre,521,estimación
+01,Azuay,0101,Cuenca,90 - 94,2022,Mujer,1129,estimación
+01,Azuay,0101,Cuenca,90 - 94,2023,Hombre,495,proyección
+01,Azuay,0101,Cuenca,90 - 94,2023,Mujer,1051,proyección
+01,Azuay,0101,Cuenca,90 - 94,2024,Hombre,483,proyección
+01,Azuay,0101,Cuenca,90 - 94,2024,Mujer,1008,proyección
+01,Azuay,0101,Cuenca,95 - 99,2022,Hombre,174,estimación
+01,Azuay,0101,Cuenca,95 - 99,2022,Mujer,447,estimación
+01,Azuay,0101,Cuenca,95 - 99,2023,Hombre,162,proyección
+01,Azuay,0101,Cuenca,95 - 99,2023,Mujer,411,proyección
+01,Azuay,0101,Cuenca,95 - 99,2024,Hombre,162,proyección
+01,Azuay,0101,Cuenca,95 - 99,2024,Mujer,391,proyección
+01,Azuay,0101,Cuenca,100 y más,2022,Hombre,51,estimación
+01,Azuay,0101,Cuenca,100 y más,2022,Mujer,178,estimación
+01,Azuay,0101,Cuenca,100 y más,2023,Hombre,46,proyección
+01,Azuay,0101,Cuenca,100 y más,2023,Mujer,158,proyección
+01,Azuay,0101,Cuenca,100 y más,2024,Hombre,43,proyección
+01,Azuay,0101,Cuenca,100 y más,2024,Mujer,146,proyección
+01,Azuay,0102,Girón,0 - 4,2022,Hombre,553,estimación
+01,Azuay,0102,Girón,0 - 4,2022,Mujer,531,estimación
+01,Azuay,0102,Girón,0 - 4,2023,Hombre,536,proyección
+01,Azuay,0102,Girón,0 - 4,2023,Mujer,514,proyección
+01,Azuay,0102,Girón,0 - 4,2024,Hombre,522,proyección
+01,Azuay,0102,Girón,0 - 4,2024,Mujer,499,proyección
+01,Azuay,0102,Girón,5 - 9,2022,Hombre,604,estimación
+01,Azuay,0102,Girón,5 - 9,2022,Mujer,583,estimación
+01,Azuay,0102,Girón,5 - 9,2023,Hombre,590,proyección
+01,Azuay,0102,Girón,5 - 9,2023,Mujer,570,proyección
+01,Azuay,0102,Girón,5 - 9,2024,Hombre,575,proyección
+01,Azuay,0102,Girón,5 - 9,2024,Mujer,555,proyección
+01,Azuay,0102,Girón,10 - 14,2022,Hombre,620,estimación
+01,Azuay,0102,Girón,10 - 14,2022,Mujer,643,estimación
+01,Azuay,0102,Girón,10 - 14,2023,Hombre,614,proyección
+01,Azuay,0102,Girón,10 - 14,2023,Mujer,639,proyección
+01,Azuay,0102,Girón,10 - 14,2024,Hombre,609,proyección
+01,Azuay,0102,Girón,10 - 14,2024,Mujer,633,proyección
+01,Azuay,0102,Girón,15 - 19,2022,Hombre,555,estimación
+01,Azuay,0102,Girón,15 - 19,2022,Mujer,585,estimación
+01,Azuay,0102,Girón,15 - 19,2023,Hombre,552,proyección
+01,Azuay,0102,Girón,15 - 19,2023,Mujer,582,proyección
+01,Azuay,0102,Girón,15 - 19,2024,Hombre,548,proyección
+01,Azuay,0102,Girón,15 - 19,2024,Mujer,583,proyección
+01,Azuay,0102,Girón,20 - 24,2022,Hombre,470,estimación
+01,Azuay,0102,Girón,20 - 24,2022,Mujer,481,estimación
+01,Azuay,0102,Girón,20 - 24,2023,Hombre,456,proyección
+01,Azuay,0102,Girón,20 - 24,2023,Mujer,469,proyección
+01,Azuay,0102,Girón,20 - 24,2024,Hombre,447,proyección
+01,Azuay,0102,Girón,20 - 24,2024,Mujer,461,proyección
+01,Azuay,0102,Girón,25 - 29,2022,Hombre,403,estimación
+01,Azuay,0102,Girón,25 - 29,2022,Mujer,454,estimación
+01,Azuay,0102,Girón,25 - 29,2023,Hombre,391,proyección
+01,Azuay,0102,Girón,25 - 29,2023,Mujer,437,proyección
+01,Azuay,0102,Girón,25 - 29,2024,Hombre,380,proyección
+01,Azuay,0102,Girón,25 - 29,2024,Mujer,421,proyección
+01,Azuay,0102,Girón,30 - 34,2022,Hombre,414,estimación
+01,Azuay,0102,Girón,30 - 34,2022,Mujer,509,estimación
+01,Azuay,0102,Girón,30 - 34,2023,Hombre,412,proyección
+01,Azuay,0102,Girón,30 - 34,2023,Mujer,500,proyección
+01,Azuay,0102,Girón,30 - 34,2024,Hombre,409,proyección
+01,Azuay,0102,Girón,30 - 34,2024,Mujer,494,proyección
+01,Azuay,0102,Girón,35 - 39,2022,Hombre,451,estimación
+01,Azuay,0102,Girón,35 - 39,2022,Mujer,458,estimación
+01,Azuay,0102,Girón,35 - 39,2023,Hombre,451,proyección
+01,Azuay,0102,Girón,35 - 39,2023,Mujer,461,proyección
+01,Azuay,0102,Girón,35 - 39,2024,Hombre,452,proyección
+01,Azuay,0102,Girón,35 - 39,2024,Mujer,461,proyección
+01,Azuay,0102,Girón,40 - 44,2022,Hombre,319,estimación
+01,Azuay,0102,Girón,40 - 44,2022,Mujer,370,estimación
+01,Azuay,0102,Girón,40 - 44,2023,Hombre,325,proyección
+01,Azuay,0102,Girón,40 - 44,2023,Mujer,378,proyección
+01,Azuay,0102,Girón,40 - 44,2024,Hombre,330,proyección
+01,Azuay,0102,Girón,40 - 44,2024,Mujer,389,proyección
+01,Azuay,0102,Girón,45 - 49,2022,Hombre,237,estimación
+01,Azuay,0102,Girón,45 - 49,2022,Mujer,360,estimación
+01,Azuay,0102,Girón,45 - 49,2023,Hombre,239,proyección
+01,Azuay,0102,Girón,45 - 49,2023,Mujer,359,proyección
+01,Azuay,0102,Girón,45 - 49,2024,Hombre,244,proyección
+01,Azuay,0102,Girón,45 - 49,2024,Mujer,359,proyección
+01,Azuay,0102,Girón,50 - 54,2022,Hombre,196,estimación
+01,Azuay,0102,Girón,50 - 54,2022,Mujer,333,estimación
+01,Azuay,0102,Girón,50 - 54,2023,Hombre,201,proyección
+01,Azuay,0102,Girón,50 - 54,2023,Mujer,333,proyección
+01,Azuay,0102,Girón,50 - 54,2024,Hombre,206,proyección
+01,Azuay,0102,Girón,50 - 54,2024,Mujer,331,proyección
+01,Azuay,0102,Girón,55 - 59,2022,Hombre,168,estimación
+01,Azuay,0102,Girón,55 - 59,2022,Mujer,267,estimación
+01,Azuay,0102,Girón,55 - 59,2023,Hombre,174,proyección
+01,Azuay,0102,Girón,55 - 59,2023,Mujer,272,proyección
+01,Azuay,0102,Girón,55 - 59,2024,Hombre,178,proyección
+01,Azuay,0102,Girón,55 - 59,2024,Mujer,277,proyección
+01,Azuay,0102,Girón,60 - 64,2022,Hombre,188,estimación
+01,Azuay,0102,Girón,60 - 64,2022,Mujer,299,estimación
+01,Azuay,0102,Girón,60 - 64,2023,Hombre,189,proyección
+01,Azuay,0102,Girón,60 - 64,2023,Mujer,301,proyección
+01,Azuay,0102,Girón,60 - 64,2024,Hombre,189,proyección
+01,Azuay,0102,Girón,60 - 64,2024,Mujer,304,proyección
+01,Azuay,0102,Girón,65 - 69,2022,Hombre,166,estimación
+01,Azuay,0102,Girón,65 - 69,2022,Mujer,290,estimación
+01,Azuay,0102,Girón,65 - 69,2023,Hombre,166,proyección
+01,Azuay,0102,Girón,65 - 69,2023,Mujer,290,proyección
+01,Azuay,0102,Girón,65 - 69,2024,Hombre,166,proyección
+01,Azuay,0102,Girón,65 - 69,2024,Mujer,288,proyección
+01,Azuay,0102,Girón,70 - 74,2022,Hombre,136,estimación
+01,Azuay,0102,Girón,70 - 74,2022,Mujer,250,estimación
+01,Azuay,0102,Girón,70 - 74,2023,Hombre,140,proyección
+01,Azuay,0102,Girón,70 - 74,2023,Mujer,253,proyección
+01,Azuay,0102,Girón,70 - 74,2024,Hombre,142,proyección
+01,Azuay,0102,Girón,70 - 74,2024,Mujer,257,proyección
+01,Azuay,0102,Girón,75 - 79,2022,Hombre,143,estimación
+01,Azuay,0102,Girón,75 - 79,2022,Mujer,187,estimación
+01,Azuay,0102,Girón,75 - 79,2023,Hombre,144,proyección
+01,Azuay,0102,Girón,75 - 79,2023,Mujer,188,proyección
+01,Azuay,0102,Girón,75 - 79,2024,Hombre,147,proyección
+01,Azuay,0102,Girón,75 - 79,2024,Mujer,192,proyección
+01,Azuay,0102,Girón,80 - 84,2022,Hombre,113,estimación
+01,Azuay,0102,Girón,80 - 84,2022,Mujer,146,estimación
+01,Azuay,0102,Girón,80 - 84,2023,Hombre,116,proyección
+01,Azuay,0102,Girón,80 - 84,2023,Mujer,147,proyección
+01,Azuay,0102,Girón,80 - 84,2024,Hombre,116,proyección
+01,Azuay,0102,Girón,80 - 84,2024,Mujer,148,proyección
+01,Azuay,0102,Girón,85 - 89,2022,Hombre,47,estimación
+01,Azuay,0102,Girón,85 - 89,2022,Mujer,68,estimación
+01,Azuay,0102,Girón,85 - 89,2023,Hombre,47,proyección
+01,Azuay,0102,Girón,85 - 89,2023,Mujer,63,proyección
+01,Azuay,0102,Girón,85 - 89,2024,Hombre,42,proyección
+01,Azuay,0102,Girón,85 - 89,2024,Mujer,59,proyección
+01,Azuay,0102,Girón,90 - 94,2022,Hombre,20,estimación
+01,Azuay,0102,Girón,90 - 94,2022,Mujer,33,estimación
+01,Azuay,0102,Girón,90 - 94,2023,Hombre,20,proyección
+01,Azuay,0102,Girón,90 - 94,2023,Mujer,34,proyección
+01,Azuay,0102,Girón,90 - 94,2024,Hombre,22,proyección
+01,Azuay,0102,Girón,90 - 94,2024,Mujer,32,proyección
+01,Azuay,0102,Girón,95 - 99,2022,Hombre,12,estimación
+01,Azuay,0102,Girón,95 - 99,2022,Mujer,17,estimación
+01,Azuay,0102,Girón,95 - 99,2023,Hombre,6,proyección
+01,Azuay,0102,Girón,95 - 99,2023,Mujer,12,proyección
+01,Azuay,0102,Girón,95 - 99,2024,Hombre,7,proyección
+01,Azuay,0102,Girón,95 - 99,2024,Mujer,11,proyección
+01,Azuay,0102,Girón,100 y más,2022,Hombre,2,estimación
+01,Azuay,0102,Girón,100 y más,2022,Mujer,6,estimación
+01,Azuay,0102,Girón,100 y más,2023,Hombre,2,proyección
+01,Azuay,0102,Girón,100 y más,2023,Mujer,5,proyección
+01,Azuay,0102,Girón,100 y más,2024,Hombre,2,proyección
+01,Azuay,0102,Girón,100 y más,2024,Mujer,5,proyección
+01,Azuay,0103,Gualaceo,0 - 4,2022,Hombre,2298,estimación
+01,Azuay,0103,Gualaceo,0 - 4,2022,Mujer,2214,estimación
+01,Azuay,0103,Gualaceo,0 - 4,2023,Hombre,2243,proyección
+01,Azuay,0103,Gualaceo,0 - 4,2023,Mujer,2154,proyección
+01,Azuay,0103,Gualaceo,0 - 4,2024,Hombre,2188,proyección
+01,Azuay,0103,Gualaceo,0 - 4,2024,Mujer,2098,proyección
+01,Azuay,0103,Gualaceo,5 - 9,2022,Hombre,2272,estimación
+01,Azuay,0103,Gualaceo,5 - 9,2022,Mujer,2285,estimación
+01,Azuay,0103,Gualaceo,5 - 9,2023,Hombre,2231,proyección
+01,Azuay,0103,Gualaceo,5 - 9,2023,Mujer,2238,proyección
+01,Azuay,0103,Gualaceo,5 - 9,2024,Hombre,2186,proyección
+01,Azuay,0103,Gualaceo,5 - 9,2024,Mujer,2189,proyección
+01,Azuay,0103,Gualaceo,10 - 14,2022,Hombre,2198,estimación
+01,Azuay,0103,Gualaceo,10 - 14,2022,Mujer,2233,estimación
+01,Azuay,0103,Gualaceo,10 - 14,2023,Hombre,2191,proyección
+01,Azuay,0103,Gualaceo,10 - 14,2023,Mujer,2233,proyección
+01,Azuay,0103,Gualaceo,10 - 14,2024,Hombre,2180,proyección
+01,Azuay,0103,Gualaceo,10 - 14,2024,Mujer,2224,proyección
+01,Azuay,0103,Gualaceo,15 - 19,2022,Hombre,2131,estimación
+01,Azuay,0103,Gualaceo,15 - 19,2022,Mujer,2100,estimación
+01,Azuay,0103,Gualaceo,15 - 19,2023,Hombre,2126,proyección
+01,Azuay,0103,Gualaceo,15 - 19,2023,Mujer,2098,proyección
+01,Azuay,0103,Gualaceo,15 - 19,2024,Hombre,2124,proyección
+01,Azuay,0103,Gualaceo,15 - 19,2024,Mujer,2106,proyección
+01,Azuay,0103,Gualaceo,20 - 24,2022,Hombre,1785,estimación
+01,Azuay,0103,Gualaceo,20 - 24,2022,Mujer,1826,estimación
+01,Azuay,0103,Gualaceo,20 - 24,2023,Hombre,1743,proyección
+01,Azuay,0103,Gualaceo,20 - 24,2023,Mujer,1778,proyección
+01,Azuay,0103,Gualaceo,20 - 24,2024,Hombre,1714,proyección
+01,Azuay,0103,Gualaceo,20 - 24,2024,Mujer,1751,proyección
+01,Azuay,0103,Gualaceo,25 - 29,2022,Hombre,1680,estimación
+01,Azuay,0103,Gualaceo,25 - 29,2022,Mujer,1999,estimación
+01,Azuay,0103,Gualaceo,25 - 29,2023,Hombre,1639,proyección
+01,Azuay,0103,Gualaceo,25 - 29,2023,Mujer,1934,proyección
+01,Azuay,0103,Gualaceo,25 - 29,2024,Hombre,1595,proyección
+01,Azuay,0103,Gualaceo,25 - 29,2024,Mujer,1876,proyección
+01,Azuay,0103,Gualaceo,30 - 34,2022,Hombre,1504,estimación
+01,Azuay,0103,Gualaceo,30 - 34,2022,Mujer,1837,estimación
+01,Azuay,0103,Gualaceo,30 - 34,2023,Hombre,1497,proyección
+01,Azuay,0103,Gualaceo,30 - 34,2023,Mujer,1817,proyección
+01,Azuay,0103,Gualaceo,30 - 34,2024,Hombre,1492,proyección
+01,Azuay,0103,Gualaceo,30 - 34,2024,Mujer,1789,proyección
+01,Azuay,0103,Gualaceo,35 - 39,2022,Hombre,1308,estimación
+01,Azuay,0103,Gualaceo,35 - 39,2022,Mujer,1605,estimación
+01,Azuay,0103,Gualaceo,35 - 39,2023,Hombre,1317,proyección
+01,Azuay,0103,Gualaceo,35 - 39,2023,Mujer,1619,proyección
+01,Azuay,0103,Gualaceo,35 - 39,2024,Hombre,1322,proyección
+01,Azuay,0103,Gualaceo,35 - 39,2024,Mujer,1629,proyección
+01,Azuay,0103,Gualaceo,40 - 44,2022,Hombre,977,estimación
+01,Azuay,0103,Gualaceo,40 - 44,2022,Mujer,1295,estimación
+01,Azuay,0103,Gualaceo,40 - 44,2023,Hombre,996,proyección
+01,Azuay,0103,Gualaceo,40 - 44,2023,Mujer,1330,proyección
+01,Azuay,0103,Gualaceo,40 - 44,2024,Hombre,1021,proyección
+01,Azuay,0103,Gualaceo,40 - 44,2024,Mujer,1370,proyección
+01,Azuay,0103,Gualaceo,45 - 49,2022,Hombre,783,estimación
+01,Azuay,0103,Gualaceo,45 - 49,2022,Mujer,1171,estimación
+01,Azuay,0103,Gualaceo,45 - 49,2023,Hombre,800,proyección
+01,Azuay,0103,Gualaceo,45 - 49,2023,Mujer,1169,proyección
+01,Azuay,0103,Gualaceo,45 - 49,2024,Hombre,816,proyección
+01,Azuay,0103,Gualaceo,45 - 49,2024,Mujer,1174,proyección
+01,Azuay,0103,Gualaceo,50 - 54,2022,Hombre,698,estimación
+01,Azuay,0103,Gualaceo,50 - 54,2022,Mujer,1124,estimación
+01,Azuay,0103,Gualaceo,50 - 54,2023,Hombre,717,proyección
+01,Azuay,0103,Gualaceo,50 - 54,2023,Mujer,1130,proyección
+01,Azuay,0103,Gualaceo,50 - 54,2024,Hombre,735,proyección
+01,Azuay,0103,Gualaceo,50 - 54,2024,Mujer,1134,proyección
+01,Azuay,0103,Gualaceo,55 - 59,2022,Hombre,578,estimación
+01,Azuay,0103,Gualaceo,55 - 59,2022,Mujer,1020,estimación
+01,Azuay,0103,Gualaceo,55 - 59,2023,Hombre,596,proyección
+01,Azuay,0103,Gualaceo,55 - 59,2023,Mujer,1041,proyección
+01,Azuay,0103,Gualaceo,55 - 59,2024,Hombre,617,proyección
+01,Azuay,0103,Gualaceo,55 - 59,2024,Mujer,1059,proyección
+01,Azuay,0103,Gualaceo,60 - 64,2022,Hombre,518,estimación
+01,Azuay,0103,Gualaceo,60 - 64,2022,Mujer,868,estimación
+01,Azuay,0103,Gualaceo,60 - 64,2023,Hombre,522,proyección
+01,Azuay,0103,Gualaceo,60 - 64,2023,Mujer,875,proyección
+01,Azuay,0103,Gualaceo,60 - 64,2024,Hombre,528,proyección
+01,Azuay,0103,Gualaceo,60 - 64,2024,Mujer,887,proyección
+01,Azuay,0103,Gualaceo,65 - 69,2022,Hombre,515,estimación
+01,Azuay,0103,Gualaceo,65 - 69,2022,Mujer,834,estimación
+01,Azuay,0103,Gualaceo,65 - 69,2023,Hombre,519,proyección
+01,Azuay,0103,Gualaceo,65 - 69,2023,Mujer,839,proyección
+01,Azuay,0103,Gualaceo,65 - 69,2024,Hombre,521,proyección
+01,Azuay,0103,Gualaceo,65 - 69,2024,Mujer,843,proyección
+01,Azuay,0103,Gualaceo,70 - 74,2022,Hombre,432,estimación
+01,Azuay,0103,Gualaceo,70 - 74,2022,Mujer,750,estimación
+01,Azuay,0103,Gualaceo,70 - 74,2023,Hombre,444,proyección
+01,Azuay,0103,Gualaceo,70 - 74,2023,Mujer,767,proyección
+01,Azuay,0103,Gualaceo,70 - 74,2024,Hombre,453,proyección
+01,Azuay,0103,Gualaceo,70 - 74,2024,Mujer,782,proyección
+01,Azuay,0103,Gualaceo,75 - 79,2022,Hombre,325,estimación
+01,Azuay,0103,Gualaceo,75 - 79,2022,Mujer,551,estimación
+01,Azuay,0103,Gualaceo,75 - 79,2023,Hombre,330,proyección
+01,Azuay,0103,Gualaceo,75 - 79,2023,Mujer,558,proyección
+01,Azuay,0103,Gualaceo,75 - 79,2024,Hombre,342,proyección
+01,Azuay,0103,Gualaceo,75 - 79,2024,Mujer,569,proyección
+01,Azuay,0103,Gualaceo,80 - 84,2022,Hombre,228,estimación
+01,Azuay,0103,Gualaceo,80 - 84,2022,Mujer,459,estimación
+01,Azuay,0103,Gualaceo,80 - 84,2023,Hombre,231,proyección
+01,Azuay,0103,Gualaceo,80 - 84,2023,Mujer,460,proyección
+01,Azuay,0103,Gualaceo,80 - 84,2024,Hombre,234,proyección
+01,Azuay,0103,Gualaceo,80 - 84,2024,Mujer,462,proyección
+01,Azuay,0103,Gualaceo,85 - 89,2022,Hombre,131,estimación
+01,Azuay,0103,Gualaceo,85 - 89,2022,Mujer,234,estimación
+01,Azuay,0103,Gualaceo,85 - 89,2023,Hombre,123,proyección
+01,Azuay,0103,Gualaceo,85 - 89,2023,Mujer,216,proyección
+01,Azuay,0103,Gualaceo,85 - 89,2024,Hombre,120,proyección
+01,Azuay,0103,Gualaceo,85 - 89,2024,Mujer,206,proyección
+01,Azuay,0103,Gualaceo,90 - 94,2022,Hombre,60,estimación
+01,Azuay,0103,Gualaceo,90 - 94,2022,Mujer,121,estimación
+01,Azuay,0103,Gualaceo,90 - 94,2023,Hombre,56,proyección
+01,Azuay,0103,Gualaceo,90 - 94,2023,Mujer,112,proyección
+01,Azuay,0103,Gualaceo,90 - 94,2024,Hombre,55,proyección
+01,Azuay,0103,Gualaceo,90 - 94,2024,Mujer,106,proyección
+01,Azuay,0103,Gualaceo,95 - 99,2022,Hombre,21,estimación
+01,Azuay,0103,Gualaceo,95 - 99,2022,Mujer,48,estimación
+01,Azuay,0103,Gualaceo,95 - 99,2023,Hombre,20,proyección
+01,Azuay,0103,Gualaceo,95 - 99,2023,Mujer,43,proyección
+01,Azuay,0103,Gualaceo,95 - 99,2024,Hombre,18,proyección
+01,Azuay,0103,Gualaceo,95 - 99,2024,Mujer,41,proyección
+01,Azuay,0103,Gualaceo,100 y más,2022,Hombre,5,estimación
+01,Azuay,0103,Gualaceo,100 y más,2022,Mujer,19,estimación
+01,Azuay,0103,Gualaceo,100 y más,2023,Hombre,5,proyección
+01,Azuay,0103,Gualaceo,100 y más,2023,Mujer,17,proyección
+01,Azuay,0103,Gualaceo,100 y más,2024,Hombre,5,proyección
+01,Azuay,0103,Gualaceo,100 y más,2024,Mujer,16,proyección
+01,Azuay,0104,Nabón,0 - 4,2022,Hombre,702,estimación
+01,Azuay,0104,Nabón,0 - 4,2022,Mujer,663,estimación
+01,Azuay,0104,Nabón,0 - 4,2023,Hombre,679,proyección
+01,Azuay,0104,Nabón,0 - 4,2023,Mujer,642,proyección
+01,Azuay,0104,Nabón,0 - 4,2024,Hombre,657,proyección
+01,Azuay,0104,Nabón,0 - 4,2024,Mujer,619,proyección
+01,Azuay,0104,Nabón,5 - 9,2022,Hombre,694,estimación
+01,Azuay,0104,Nabón,5 - 9,2022,Mujer,666,estimación
+01,Azuay,0104,Nabón,5 - 9,2023,Hombre,674,proyección
+01,Azuay,0104,Nabón,5 - 9,2023,Mujer,647,proyección
+01,Azuay,0104,Nabón,5 - 9,2024,Hombre,656,proyección
+01,Azuay,0104,Nabón,5 - 9,2024,Mujer,630,proyección
+01,Azuay,0104,Nabón,10 - 14,2022,Hombre,702,estimación
+01,Azuay,0104,Nabón,10 - 14,2022,Mujer,723,estimación
+01,Azuay,0104,Nabón,10 - 14,2023,Hombre,696,proyección
+01,Azuay,0104,Nabón,10 - 14,2023,Mujer,719,proyección
+01,Azuay,0104,Nabón,10 - 14,2024,Hombre,687,proyección
+01,Azuay,0104,Nabón,10 - 14,2024,Mujer,711,proyección
+01,Azuay,0104,Nabón,15 - 19,2022,Hombre,798,estimación
+01,Azuay,0104,Nabón,15 - 19,2022,Mujer,824,estimación
+01,Azuay,0104,Nabón,15 - 19,2023,Hombre,791,proyección
+01,Azuay,0104,Nabón,15 - 19,2023,Mujer,818,proyección
+01,Azuay,0104,Nabón,15 - 19,2024,Hombre,784,proyección
+01,Azuay,0104,Nabón,15 - 19,2024,Mujer,815,proyección
+01,Azuay,0104,Nabón,20 - 24,2022,Hombre,625,estimación
+01,Azuay,0104,Nabón,20 - 24,2022,Mujer,596,estimación
+01,Azuay,0104,Nabón,20 - 24,2023,Hombre,606,proyección
+01,Azuay,0104,Nabón,20 - 24,2023,Mujer,578,proyección
+01,Azuay,0104,Nabón,20 - 24,2024,Hombre,593,proyección
+01,Azuay,0104,Nabón,20 - 24,2024,Mujer,567,proyección
+01,Azuay,0104,Nabón,25 - 29,2022,Hombre,449,estimación
+01,Azuay,0104,Nabón,25 - 29,2022,Mujer,537,estimación
+01,Azuay,0104,Nabón,25 - 29,2023,Hombre,433,proyección
+01,Azuay,0104,Nabón,25 - 29,2023,Mujer,518,proyección
+01,Azuay,0104,Nabón,25 - 29,2024,Hombre,419,proyección
+01,Azuay,0104,Nabón,25 - 29,2024,Mujer,499,proyección
+01,Azuay,0104,Nabón,30 - 34,2022,Hombre,386,estimación
+01,Azuay,0104,Nabón,30 - 34,2022,Mujer,529,estimación
+01,Azuay,0104,Nabón,30 - 34,2023,Hombre,381,proyección
+01,Azuay,0104,Nabón,30 - 34,2023,Mujer,520,proyección
+01,Azuay,0104,Nabón,30 - 34,2024,Hombre,376,proyección
+01,Azuay,0104,Nabón,30 - 34,2024,Mujer,509,proyección
+01,Azuay,0104,Nabón,35 - 39,2022,Hombre,366,estimación
+01,Azuay,0104,Nabón,35 - 39,2022,Mujer,482,estimación
+01,Azuay,0104,Nabón,35 - 39,2023,Hombre,367,proyección
+01,Azuay,0104,Nabón,35 - 39,2023,Mujer,482,proyección
+01,Azuay,0104,Nabón,35 - 39,2024,Hombre,366,proyección
+01,Azuay,0104,Nabón,35 - 39,2024,Mujer,481,proyección
+01,Azuay,0104,Nabón,40 - 44,2022,Hombre,334,estimación
+01,Azuay,0104,Nabón,40 - 44,2022,Mujer,403,estimación
+01,Azuay,0104,Nabón,40 - 44,2023,Hombre,341,proyección
+01,Azuay,0104,Nabón,40 - 44,2023,Mujer,410,proyección
+01,Azuay,0104,Nabón,40 - 44,2024,Hombre,346,proyección
+01,Azuay,0104,Nabón,40 - 44,2024,Mujer,422,proyección
+01,Azuay,0104,Nabón,45 - 49,2022,Hombre,304,estimación
+01,Azuay,0104,Nabón,45 - 49,2022,Mujer,403,estimación
+01,Azuay,0104,Nabón,45 - 49,2023,Hombre,311,proyección
+01,Azuay,0104,Nabón,45 - 49,2023,Mujer,400,proyección
+01,Azuay,0104,Nabón,45 - 49,2024,Hombre,317,proyección
+01,Azuay,0104,Nabón,45 - 49,2024,Mujer,399,proyección
+01,Azuay,0104,Nabón,50 - 54,2022,Hombre,318,estimación
+01,Azuay,0104,Nabón,50 - 54,2022,Mujer,414,estimación
+01,Azuay,0104,Nabón,50 - 54,2023,Hombre,324,proyección
+01,Azuay,0104,Nabón,50 - 54,2023,Mujer,415,proyección
+01,Azuay,0104,Nabón,50 - 54,2024,Hombre,330,proyección
+01,Azuay,0104,Nabón,50 - 54,2024,Mujer,414,proyección
+01,Azuay,0104,Nabón,55 - 59,2022,Hombre,267,estimación
+01,Azuay,0104,Nabón,55 - 59,2022,Mujer,375,estimación
+01,Azuay,0104,Nabón,55 - 59,2023,Hombre,272,proyección
+01,Azuay,0104,Nabón,55 - 59,2023,Mujer,380,proyección
+01,Azuay,0104,Nabón,55 - 59,2024,Hombre,281,proyección
+01,Azuay,0104,Nabón,55 - 59,2024,Mujer,385,proyección
+01,Azuay,0104,Nabón,60 - 64,2022,Hombre,231,estimación
+01,Azuay,0104,Nabón,60 - 64,2022,Mujer,358,estimación
+01,Azuay,0104,Nabón,60 - 64,2023,Hombre,232,proyección
+01,Azuay,0104,Nabón,60 - 64,2023,Mujer,359,proyección
+01,Azuay,0104,Nabón,60 - 64,2024,Hombre,234,proyección
+01,Azuay,0104,Nabón,60 - 64,2024,Mujer,361,proyección
+01,Azuay,0104,Nabón,65 - 69,2022,Hombre,234,estimación
+01,Azuay,0104,Nabón,65 - 69,2022,Mujer,372,estimación
+01,Azuay,0104,Nabón,65 - 69,2023,Hombre,233,proyección
+01,Azuay,0104,Nabón,65 - 69,2023,Mujer,372,proyección
+01,Azuay,0104,Nabón,65 - 69,2024,Hombre,234,proyección
+01,Azuay,0104,Nabón,65 - 69,2024,Mujer,372,proyección
+01,Azuay,0104,Nabón,70 - 74,2022,Hombre,213,estimación
+01,Azuay,0104,Nabón,70 - 74,2022,Mujer,337,estimación
+01,Azuay,0104,Nabón,70 - 74,2023,Hombre,218,proyección
+01,Azuay,0104,Nabón,70 - 74,2023,Mujer,342,proyección
+01,Azuay,0104,Nabón,70 - 74,2024,Hombre,219,proyección
+01,Azuay,0104,Nabón,70 - 74,2024,Mujer,347,proyección
+01,Azuay,0104,Nabón,75 - 79,2022,Hombre,160,estimación
+01,Azuay,0104,Nabón,75 - 79,2022,Mujer,221,estimación
+01,Azuay,0104,Nabón,75 - 79,2023,Hombre,161,proyección
+01,Azuay,0104,Nabón,75 - 79,2023,Mujer,221,proyección
+01,Azuay,0104,Nabón,75 - 79,2024,Hombre,167,proyección
+01,Azuay,0104,Nabón,75 - 79,2024,Mujer,225,proyección
+01,Azuay,0104,Nabón,80 - 84,2022,Hombre,128,estimación
+01,Azuay,0104,Nabón,80 - 84,2022,Mujer,192,estimación
+01,Azuay,0104,Nabón,80 - 84,2023,Hombre,128,proyección
+01,Azuay,0104,Nabón,80 - 84,2023,Mujer,192,proyección
+01,Azuay,0104,Nabón,80 - 84,2024,Hombre,129,proyección
+01,Azuay,0104,Nabón,80 - 84,2024,Mujer,192,proyección
+01,Azuay,0104,Nabón,85 - 89,2022,Hombre,68,estimación
+01,Azuay,0104,Nabón,85 - 89,2022,Mujer,84,estimación
+01,Azuay,0104,Nabón,85 - 89,2023,Hombre,64,proyección
+01,Azuay,0104,Nabón,85 - 89,2023,Mujer,76,proyección
+01,Azuay,0104,Nabón,85 - 89,2024,Hombre,59,proyección
+01,Azuay,0104,Nabón,85 - 89,2024,Mujer,74,proyección
+01,Azuay,0104,Nabón,90 - 94,2022,Hombre,30,estimación
+01,Azuay,0104,Nabón,90 - 94,2022,Mujer,41,estimación
+01,Azuay,0104,Nabón,90 - 94,2023,Hombre,26,proyección
+01,Azuay,0104,Nabón,90 - 94,2023,Mujer,41,proyección
+01,Azuay,0104,Nabón,90 - 94,2024,Hombre,28,proyección
+01,Azuay,0104,Nabón,90 - 94,2024,Mujer,37,proyección
+01,Azuay,0104,Nabón,95 - 99,2022,Hombre,9,estimación
+01,Azuay,0104,Nabón,95 - 99,2022,Mujer,19,estimación
+01,Azuay,0104,Nabón,95 - 99,2023,Hombre,11,proyección
+01,Azuay,0104,Nabón,95 - 99,2023,Mujer,15,proyección
+01,Azuay,0104,Nabón,95 - 99,2024,Hombre,9,proyección
+01,Azuay,0104,Nabón,95 - 99,2024,Mujer,14,proyección
+01,Azuay,0104,Nabón,100 y más,2022,Hombre,3,estimación
+01,Azuay,0104,Nabón,100 y más,2022,Mujer,8,estimación
+01,Azuay,0104,Nabón,100 y más,2023,Hombre,2,proyección
+01,Azuay,0104,Nabón,100 y más,2023,Mujer,6,proyección
+01,Azuay,0104,Nabón,100 y más,2024,Hombre,2,proyección
+01,Azuay,0104,Nabón,100 y más,2024,Mujer,6,proyección
+01,Azuay,0105,Paute,0 - 4,2022,Hombre,1253,estimación
+01,Azuay,0105,Paute,0 - 4,2022,Mujer,1206,estimación
+01,Azuay,0105,Paute,0 - 4,2023,Hombre,1224,proyección
+01,Azuay,0105,Paute,0 - 4,2023,Mujer,1177,proyección
+01,Azuay,0105,Paute,0 - 4,2024,Hombre,1194,proyección
+01,Azuay,0105,Paute,0 - 4,2024,Mujer,1148,proyección
+01,Azuay,0105,Paute,5 - 9,2022,Hombre,1255,estimación
+01,Azuay,0105,Paute,5 - 9,2022,Mujer,1248,estimación
+01,Azuay,0105,Paute,5 - 9,2023,Hombre,1233,proyección
+01,Azuay,0105,Paute,5 - 9,2023,Mujer,1225,proyección
+01,Azuay,0105,Paute,5 - 9,2024,Hombre,1209,proyección
+01,Azuay,0105,Paute,5 - 9,2024,Mujer,1199,proyección
+01,Azuay,0105,Paute,10 - 14,2022,Hombre,1312,estimación
+01,Azuay,0105,Paute,10 - 14,2022,Mujer,1269,estimación
+01,Azuay,0105,Paute,10 - 14,2023,Hombre,1310,proyección
+01,Azuay,0105,Paute,10 - 14,2023,Mujer,1271,proyección
+01,Azuay,0105,Paute,10 - 14,2024,Hombre,1304,proyección
+01,Azuay,0105,Paute,10 - 14,2024,Mujer,1269,proyección
+01,Azuay,0105,Paute,15 - 19,2022,Hombre,1254,estimación
+01,Azuay,0105,Paute,15 - 19,2022,Mujer,1240,estimación
+01,Azuay,0105,Paute,15 - 19,2023,Hombre,1252,proyección
+01,Azuay,0105,Paute,15 - 19,2023,Mujer,1241,proyección
+01,Azuay,0105,Paute,15 - 19,2024,Hombre,1253,proyección
+01,Azuay,0105,Paute,15 - 19,2024,Mujer,1246,proyección
+01,Azuay,0105,Paute,20 - 24,2022,Hombre,1117,estimación
+01,Azuay,0105,Paute,20 - 24,2022,Mujer,1151,estimación
+01,Azuay,0105,Paute,20 - 24,2023,Hombre,1094,proyección
+01,Azuay,0105,Paute,20 - 24,2023,Mujer,1121,proyección
+01,Azuay,0105,Paute,20 - 24,2024,Hombre,1077,proyección
+01,Azuay,0105,Paute,20 - 24,2024,Mujer,1106,proyección
+01,Azuay,0105,Paute,25 - 29,2022,Hombre,1036,estimación
+01,Azuay,0105,Paute,25 - 29,2022,Mujer,1189,estimación
+01,Azuay,0105,Paute,25 - 29,2023,Hombre,1011,proyección
+01,Azuay,0105,Paute,25 - 29,2023,Mujer,1149,proyección
+01,Azuay,0105,Paute,25 - 29,2024,Hombre,987,proyección
+01,Azuay,0105,Paute,25 - 29,2024,Mujer,1117,proyección
+01,Azuay,0105,Paute,30 - 34,2022,Hombre,990,estimación
+01,Azuay,0105,Paute,30 - 34,2022,Mujer,1100,estimación
+01,Azuay,0105,Paute,30 - 34,2023,Hombre,987,proyección
+01,Azuay,0105,Paute,30 - 34,2023,Mujer,1092,proyección
+01,Azuay,0105,Paute,30 - 34,2024,Hombre,984,proyección
+01,Azuay,0105,Paute,30 - 34,2024,Mujer,1078,proyección
+01,Azuay,0105,Paute,35 - 39,2022,Hombre,839,estimación
+01,Azuay,0105,Paute,35 - 39,2022,Mujer,1073,estimación
+01,Azuay,0105,Paute,35 - 39,2023,Hombre,847,proyección
+01,Azuay,0105,Paute,35 - 39,2023,Mujer,1087,proyección
+01,Azuay,0105,Paute,35 - 39,2024,Hombre,848,proyección
+01,Azuay,0105,Paute,35 - 39,2024,Mujer,1093,proyección
+01,Azuay,0105,Paute,40 - 44,2022,Hombre,720,estimación
+01,Azuay,0105,Paute,40 - 44,2022,Mujer,890,estimación
+01,Azuay,0105,Paute,40 - 44,2023,Hombre,737,proyección
+01,Azuay,0105,Paute,40 - 44,2023,Mujer,916,proyección
+01,Azuay,0105,Paute,40 - 44,2024,Hombre,757,proyección
+01,Azuay,0105,Paute,40 - 44,2024,Mujer,945,proyección
+01,Azuay,0105,Paute,45 - 49,2022,Hombre,582,estimación
+01,Azuay,0105,Paute,45 - 49,2022,Mujer,764,estimación
+01,Azuay,0105,Paute,45 - 49,2023,Hombre,595,proyección
+01,Azuay,0105,Paute,45 - 49,2023,Mujer,763,proyección
+01,Azuay,0105,Paute,45 - 49,2024,Hombre,609,proyección
+01,Azuay,0105,Paute,45 - 49,2024,Mujer,768,proyección
+01,Azuay,0105,Paute,50 - 54,2022,Hombre,510,estimación
+01,Azuay,0105,Paute,50 - 54,2022,Mujer,687,estimación
+01,Azuay,0105,Paute,50 - 54,2023,Hombre,525,proyección
+01,Azuay,0105,Paute,50 - 54,2023,Mujer,694,proyección
+01,Azuay,0105,Paute,50 - 54,2024,Hombre,539,proyección
+01,Azuay,0105,Paute,50 - 54,2024,Mujer,697,proyección
+01,Azuay,0105,Paute,55 - 59,2022,Hombre,398,estimación
+01,Azuay,0105,Paute,55 - 59,2022,Mujer,599,estimación
+01,Azuay,0105,Paute,55 - 59,2023,Hombre,412,proyección
+01,Azuay,0105,Paute,55 - 59,2023,Mujer,612,proyección
+01,Azuay,0105,Paute,55 - 59,2024,Hombre,425,proyección
+01,Azuay,0105,Paute,55 - 59,2024,Mujer,626,proyección
+01,Azuay,0105,Paute,60 - 64,2022,Hombre,307,estimación
+01,Azuay,0105,Paute,60 - 64,2022,Mujer,595,estimación
+01,Azuay,0105,Paute,60 - 64,2023,Hombre,309,proyección
+01,Azuay,0105,Paute,60 - 64,2023,Mujer,602,proyección
+01,Azuay,0105,Paute,60 - 64,2024,Hombre,314,proyección
+01,Azuay,0105,Paute,60 - 64,2024,Mujer,610,proyección
+01,Azuay,0105,Paute,65 - 69,2022,Hombre,301,estimación
+01,Azuay,0105,Paute,65 - 69,2022,Mujer,476,estimación
+01,Azuay,0105,Paute,65 - 69,2023,Hombre,302,proyección
+01,Azuay,0105,Paute,65 - 69,2023,Mujer,480,proyección
+01,Azuay,0105,Paute,65 - 69,2024,Hombre,305,proyección
+01,Azuay,0105,Paute,65 - 69,2024,Mujer,483,proyección
+01,Azuay,0105,Paute,70 - 74,2022,Hombre,276,estimación
+01,Azuay,0105,Paute,70 - 74,2022,Mujer,428,estimación
+01,Azuay,0105,Paute,70 - 74,2023,Hombre,284,proyección
+01,Azuay,0105,Paute,70 - 74,2023,Mujer,437,proyección
+01,Azuay,0105,Paute,70 - 74,2024,Hombre,290,proyección
+01,Azuay,0105,Paute,70 - 74,2024,Mujer,448,proyección
+01,Azuay,0105,Paute,75 - 79,2022,Hombre,209,estimación
+01,Azuay,0105,Paute,75 - 79,2022,Mujer,360,estimación
+01,Azuay,0105,Paute,75 - 79,2023,Hombre,212,proyección
+01,Azuay,0105,Paute,75 - 79,2023,Mujer,367,proyección
+01,Azuay,0105,Paute,75 - 79,2024,Hombre,220,proyección
+01,Azuay,0105,Paute,75 - 79,2024,Mujer,374,proyección
+01,Azuay,0105,Paute,80 - 84,2022,Hombre,174,estimación
+01,Azuay,0105,Paute,80 - 84,2022,Mujer,296,estimación
+01,Azuay,0105,Paute,80 - 84,2023,Hombre,177,proyección
+01,Azuay,0105,Paute,80 - 84,2023,Mujer,297,proyección
+01,Azuay,0105,Paute,80 - 84,2024,Hombre,181,proyección
+01,Azuay,0105,Paute,80 - 84,2024,Mujer,301,proyección
+01,Azuay,0105,Paute,85 - 89,2022,Hombre,79,estimación
+01,Azuay,0105,Paute,85 - 89,2022,Mujer,164,estimación
+01,Azuay,0105,Paute,85 - 89,2023,Hombre,76,proyección
+01,Azuay,0105,Paute,85 - 89,2023,Mujer,153,proyección
+01,Azuay,0105,Paute,85 - 89,2024,Hombre,73,proyección
+01,Azuay,0105,Paute,85 - 89,2024,Mujer,145,proyección
+01,Azuay,0105,Paute,90 - 94,2022,Hombre,38,estimación
+01,Azuay,0105,Paute,90 - 94,2022,Mujer,86,estimación
+01,Azuay,0105,Paute,90 - 94,2023,Hombre,34,proyección
+01,Azuay,0105,Paute,90 - 94,2023,Mujer,79,proyección
+01,Azuay,0105,Paute,90 - 94,2024,Hombre,33,proyección
+01,Azuay,0105,Paute,90 - 94,2024,Mujer,77,proyección
+01,Azuay,0105,Paute,95 - 99,2022,Hombre,13,estimación
+01,Azuay,0105,Paute,95 - 99,2022,Mujer,34,estimación
+01,Azuay,0105,Paute,95 - 99,2023,Hombre,12,proyección
+01,Azuay,0105,Paute,95 - 99,2023,Mujer,31,proyección
+01,Azuay,0105,Paute,95 - 99,2024,Hombre,12,proyección
+01,Azuay,0105,Paute,95 - 99,2024,Mujer,29,proyección
+01,Azuay,0105,Paute,100 y más,2022,Hombre,4,estimación
+01,Azuay,0105,Paute,100 y más,2022,Mujer,13,estimación
+01,Azuay,0105,Paute,100 y más,2023,Hombre,4,proyección
+01,Azuay,0105,Paute,100 y más,2023,Mujer,11,proyección
+01,Azuay,0105,Paute,100 y más,2024,Hombre,3,proyección
+01,Azuay,0105,Paute,100 y más,2024,Mujer,9,proyección
+01,Azuay,0106,Pucará,0 - 4,2022,Hombre,528,estimación
+01,Azuay,0106,Pucará,0 - 4,2022,Mujer,484,estimación
+01,Azuay,0106,Pucará,0 - 4,2023,Hombre,511,proyección
+01,Azuay,0106,Pucará,0 - 4,2023,Mujer,468,proyección
+01,Azuay,0106,Pucará,0 - 4,2024,Hombre,494,proyección
+01,Azuay,0106,Pucará,0 - 4,2024,Mujer,456,proyección
+01,Azuay,0106,Pucará,5 - 9,2022,Hombre,514,estimación
+01,Azuay,0106,Pucará,5 - 9,2022,Mujer,477,estimación
+01,Azuay,0106,Pucará,5 - 9,2023,Hombre,503,proyección
+01,Azuay,0106,Pucará,5 - 9,2023,Mujer,465,proyección
+01,Azuay,0106,Pucará,5 - 9,2024,Hombre,488,proyección
+01,Azuay,0106,Pucará,5 - 9,2024,Mujer,449,proyección
+01,Azuay,0106,Pucará,10 - 14,2022,Hombre,532,estimación
+01,Azuay,0106,Pucará,10 - 14,2022,Mujer,532,estimación
+01,Azuay,0106,Pucará,10 - 14,2023,Hombre,527,proyección
+01,Azuay,0106,Pucará,10 - 14,2023,Mujer,528,proyección
+01,Azuay,0106,Pucará,10 - 14,2024,Hombre,520,proyección
+01,Azuay,0106,Pucará,10 - 14,2024,Mujer,523,proyección
+01,Azuay,0106,Pucará,15 - 19,2022,Hombre,515,estimación
+01,Azuay,0106,Pucará,15 - 19,2022,Mujer,525,estimación
+01,Azuay,0106,Pucará,15 - 19,2023,Hombre,510,proyección
+01,Azuay,0106,Pucará,15 - 19,2023,Mujer,522,proyección
+01,Azuay,0106,Pucará,15 - 19,2024,Hombre,508,proyección
+01,Azuay,0106,Pucará,15 - 19,2024,Mujer,520,proyección
+01,Azuay,0106,Pucará,20 - 24,2022,Hombre,356,estimación
+01,Azuay,0106,Pucará,20 - 24,2022,Mujer,379,estimación
+01,Azuay,0106,Pucará,20 - 24,2023,Hombre,344,proyección
+01,Azuay,0106,Pucará,20 - 24,2023,Mujer,369,proyección
+01,Azuay,0106,Pucará,20 - 24,2024,Hombre,336,proyección
+01,Azuay,0106,Pucará,20 - 24,2024,Mujer,361,proyección
+01,Azuay,0106,Pucará,25 - 29,2022,Hombre,337,estimación
+01,Azuay,0106,Pucará,25 - 29,2022,Mujer,386,estimación
+01,Azuay,0106,Pucará,25 - 29,2023,Hombre,325,proyección
+01,Azuay,0106,Pucará,25 - 29,2023,Mujer,373,proyección
+01,Azuay,0106,Pucará,25 - 29,2024,Hombre,314,proyección
+01,Azuay,0106,Pucará,25 - 29,2024,Mujer,359,proyección
+01,Azuay,0106,Pucará,30 - 34,2022,Hombre,295,estimación
+01,Azuay,0106,Pucará,30 - 34,2022,Mujer,387,estimación
+01,Azuay,0106,Pucará,30 - 34,2023,Hombre,293,proyección
+01,Azuay,0106,Pucará,30 - 34,2023,Mujer,380,proyección
+01,Azuay,0106,Pucará,30 - 34,2024,Hombre,290,proyección
+01,Azuay,0106,Pucará,30 - 34,2024,Mujer,373,proyección
+01,Azuay,0106,Pucará,35 - 39,2022,Hombre,237,estimación
+01,Azuay,0106,Pucará,35 - 39,2022,Mujer,271,estimación
+01,Azuay,0106,Pucará,35 - 39,2023,Hombre,236,proyección
+01,Azuay,0106,Pucará,35 - 39,2023,Mujer,271,proyección
+01,Azuay,0106,Pucará,35 - 39,2024,Hombre,236,proyección
+01,Azuay,0106,Pucará,35 - 39,2024,Mujer,272,proyección
+01,Azuay,0106,Pucará,40 - 44,2022,Hombre,248,estimación
+01,Azuay,0106,Pucará,40 - 44,2022,Mujer,263,estimación
+01,Azuay,0106,Pucará,40 - 44,2023,Hombre,252,proyección
+01,Azuay,0106,Pucará,40 - 44,2023,Mujer,268,proyección
+01,Azuay,0106,Pucará,40 - 44,2024,Hombre,257,proyección
+01,Azuay,0106,Pucará,40 - 44,2024,Mujer,276,proyección
+01,Azuay,0106,Pucará,45 - 49,2022,Hombre,241,estimación
+01,Azuay,0106,Pucará,45 - 49,2022,Mujer,256,estimación
+01,Azuay,0106,Pucará,45 - 49,2023,Hombre,244,proyección
+01,Azuay,0106,Pucará,45 - 49,2023,Mujer,254,proyección
+01,Azuay,0106,Pucará,45 - 49,2024,Hombre,247,proyección
+01,Azuay,0106,Pucará,45 - 49,2024,Mujer,254,proyección
+01,Azuay,0106,Pucará,50 - 54,2022,Hombre,204,estimación
+01,Azuay,0106,Pucará,50 - 54,2022,Mujer,234,estimación
+01,Azuay,0106,Pucará,50 - 54,2023,Hombre,208,proyección
+01,Azuay,0106,Pucará,50 - 54,2023,Mujer,233,proyección
+01,Azuay,0106,Pucará,50 - 54,2024,Hombre,214,proyección
+01,Azuay,0106,Pucará,50 - 54,2024,Mujer,233,proyección
+01,Azuay,0106,Pucará,55 - 59,2022,Hombre,181,estimación
+01,Azuay,0106,Pucará,55 - 59,2022,Mujer,218,estimación
+01,Azuay,0106,Pucará,55 - 59,2023,Hombre,185,proyección
+01,Azuay,0106,Pucará,55 - 59,2023,Mujer,222,proyección
+01,Azuay,0106,Pucará,55 - 59,2024,Hombre,190,proyección
+01,Azuay,0106,Pucará,55 - 59,2024,Mujer,225,proyección
+01,Azuay,0106,Pucará,60 - 64,2022,Hombre,146,estimación
+01,Azuay,0106,Pucará,60 - 64,2022,Mujer,188,estimación
+01,Azuay,0106,Pucará,60 - 64,2023,Hombre,145,proyección
+01,Azuay,0106,Pucará,60 - 64,2023,Mujer,186,proyección
+01,Azuay,0106,Pucará,60 - 64,2024,Hombre,145,proyección
+01,Azuay,0106,Pucará,60 - 64,2024,Mujer,188,proyección
+01,Azuay,0106,Pucará,65 - 69,2022,Hombre,165,estimación
+01,Azuay,0106,Pucará,65 - 69,2022,Mujer,184,estimación
+01,Azuay,0106,Pucará,65 - 69,2023,Hombre,165,proyección
+01,Azuay,0106,Pucará,65 - 69,2023,Mujer,183,proyección
+01,Azuay,0106,Pucará,65 - 69,2024,Hombre,165,proyección
+01,Azuay,0106,Pucará,65 - 69,2024,Mujer,183,proyección
+01,Azuay,0106,Pucará,70 - 74,2022,Hombre,111,estimación
+01,Azuay,0106,Pucará,70 - 74,2022,Mujer,158,estimación
+01,Azuay,0106,Pucará,70 - 74,2023,Hombre,112,proyección
+01,Azuay,0106,Pucará,70 - 74,2023,Mujer,160,proyección
+01,Azuay,0106,Pucará,70 - 74,2024,Hombre,113,proyección
+01,Azuay,0106,Pucará,70 - 74,2024,Mujer,164,proyección
+01,Azuay,0106,Pucará,75 - 79,2022,Hombre,81,estimación
+01,Azuay,0106,Pucará,75 - 79,2022,Mujer,111,estimación
+01,Azuay,0106,Pucará,75 - 79,2023,Hombre,84,proyección
+01,Azuay,0106,Pucará,75 - 79,2023,Mujer,112,proyección
+01,Azuay,0106,Pucará,75 - 79,2024,Hombre,84,proyección
+01,Azuay,0106,Pucará,75 - 79,2024,Mujer,114,proyección
+01,Azuay,0106,Pucará,80 - 84,2022,Hombre,71,estimación
+01,Azuay,0106,Pucará,80 - 84,2022,Mujer,90,estimación
+01,Azuay,0106,Pucará,80 - 84,2023,Hombre,71,proyección
+01,Azuay,0106,Pucará,80 - 84,2023,Mujer,89,proyección
+01,Azuay,0106,Pucará,80 - 84,2024,Hombre,71,proyección
+01,Azuay,0106,Pucará,80 - 84,2024,Mujer,89,proyección
+01,Azuay,0106,Pucará,85 - 89,2022,Hombre,32,estimación
+01,Azuay,0106,Pucará,85 - 89,2022,Mujer,45,estimación
+01,Azuay,0106,Pucará,85 - 89,2023,Hombre,30,proyección
+01,Azuay,0106,Pucará,85 - 89,2023,Mujer,43,proyección
+01,Azuay,0106,Pucará,85 - 89,2024,Hombre,30,proyección
+01,Azuay,0106,Pucará,85 - 89,2024,Mujer,40,proyección
+01,Azuay,0106,Pucará,90 - 94,2022,Hombre,12,estimación
+01,Azuay,0106,Pucará,90 - 94,2022,Mujer,22,estimación
+01,Azuay,0106,Pucará,90 - 94,2023,Hombre,11,proyección
+01,Azuay,0106,Pucará,90 - 94,2023,Mujer,19,proyección
+01,Azuay,0106,Pucará,90 - 94,2024,Hombre,11,proyección
+01,Azuay,0106,Pucará,90 - 94,2024,Mujer,18,proyección
+01,Azuay,0106,Pucará,95 - 99,2022,Hombre,5,estimación
+01,Azuay,0106,Pucará,95 - 99,2022,Mujer,9,estimación
+01,Azuay,0106,Pucará,95 - 99,2023,Hombre,5,proyección
+01,Azuay,0106,Pucará,95 - 99,2023,Mujer,8,proyección
+01,Azuay,0106,Pucará,95 - 99,2024,Hombre,3,proyección
+01,Azuay,0106,Pucará,95 - 99,2024,Mujer,8,proyección
+01,Azuay,0106,Pucará,100 y más,2022,Hombre,1,estimación
+01,Azuay,0106,Pucará,100 y más,2022,Mujer,3,estimación
+01,Azuay,0106,Pucará,100 y más,2023,Hombre,1,proyección
+01,Azuay,0106,Pucará,100 y más,2023,Mujer,3,proyección
+01,Azuay,0106,Pucará,100 y más,2024,Hombre,1,proyección
+01,Azuay,0106,Pucará,100 y más,2024,Mujer,3,proyección
+01,Azuay,0107,San Fernando,0 - 4,2022,Hombre,185,estimación
+01,Azuay,0107,San Fernando,0 - 4,2022,Mujer,151,estimación
+01,Azuay,0107,San Fernando,0 - 4,2023,Hombre,177,proyección
+01,Azuay,0107,San Fernando,0 - 4,2023,Mujer,144,proyección
+01,Azuay,0107,San Fernando,0 - 4,2024,Hombre,171,proyección
+01,Azuay,0107,San Fernando,0 - 4,2024,Mujer,138,proyección
+01,Azuay,0107,San Fernando,5 - 9,2022,Hombre,160,estimación
+01,Azuay,0107,San Fernando,5 - 9,2022,Mujer,159,estimación
+01,Azuay,0107,San Fernando,5 - 9,2023,Hombre,154,proyección
+01,Azuay,0107,San Fernando,5 - 9,2023,Mujer,156,proyección
+01,Azuay,0107,San Fernando,5 - 9,2024,Hombre,149,proyección
+01,Azuay,0107,San Fernando,5 - 9,2024,Mujer,149,proyección
+01,Azuay,0107,San Fernando,10 - 14,2022,Hombre,175,estimación
+01,Azuay,0107,San Fernando,10 - 14,2022,Mujer,164,estimación
+01,Azuay,0107,San Fernando,10 - 14,2023,Hombre,174,proyección
+01,Azuay,0107,San Fernando,10 - 14,2023,Mujer,162,proyección
+01,Azuay,0107,San Fernando,10 - 14,2024,Hombre,171,proyección
+01,Azuay,0107,San Fernando,10 - 14,2024,Mujer,161,proyección
+01,Azuay,0107,San Fernando,15 - 19,2022,Hombre,148,estimación
+01,Azuay,0107,San Fernando,15 - 19,2022,Mujer,164,estimación
+01,Azuay,0107,San Fernando,15 - 19,2023,Hombre,145,proyección
+01,Azuay,0107,San Fernando,15 - 19,2023,Mujer,164,proyección
+01,Azuay,0107,San Fernando,15 - 19,2024,Hombre,143,proyección
+01,Azuay,0107,San Fernando,15 - 19,2024,Mujer,164,proyección
+01,Azuay,0107,San Fernando,20 - 24,2022,Hombre,122,estimación
+01,Azuay,0107,San Fernando,20 - 24,2022,Mujer,135,estimación
+01,Azuay,0107,San Fernando,20 - 24,2023,Hombre,120,proyección
+01,Azuay,0107,San Fernando,20 - 24,2023,Mujer,131,proyección
+01,Azuay,0107,San Fernando,20 - 24,2024,Hombre,118,proyección
+01,Azuay,0107,San Fernando,20 - 24,2024,Mujer,125,proyección
+01,Azuay,0107,San Fernando,25 - 29,2022,Hombre,129,estimación
+01,Azuay,0107,San Fernando,25 - 29,2022,Mujer,150,estimación
+01,Azuay,0107,San Fernando,25 - 29,2023,Hombre,125,proyección
+01,Azuay,0107,San Fernando,25 - 29,2023,Mujer,147,proyección
+01,Azuay,0107,San Fernando,25 - 29,2024,Hombre,120,proyección
+01,Azuay,0107,San Fernando,25 - 29,2024,Mujer,140,proyección
+01,Azuay,0107,San Fernando,30 - 34,2022,Hombre,135,estimación
+01,Azuay,0107,San Fernando,30 - 34,2022,Mujer,184,estimación
+01,Azuay,0107,San Fernando,30 - 34,2023,Hombre,134,proyección
+01,Azuay,0107,San Fernando,30 - 34,2023,Mujer,180,proyección
+01,Azuay,0107,San Fernando,30 - 34,2024,Hombre,133,proyección
+01,Azuay,0107,San Fernando,30 - 34,2024,Mujer,176,proyección
+01,Azuay,0107,San Fernando,35 - 39,2022,Hombre,108,estimación
+01,Azuay,0107,San Fernando,35 - 39,2022,Mujer,142,estimación
+01,Azuay,0107,San Fernando,35 - 39,2023,Hombre,107,proyección
+01,Azuay,0107,San Fernando,35 - 39,2023,Mujer,143,proyección
+01,Azuay,0107,San Fernando,35 - 39,2024,Hombre,107,proyección
+01,Azuay,0107,San Fernando,35 - 39,2024,Mujer,142,proyección
+01,Azuay,0107,San Fernando,40 - 44,2022,Hombre,103,estimación
+01,Azuay,0107,San Fernando,40 - 44,2022,Mujer,111,estimación
+01,Azuay,0107,San Fernando,40 - 44,2023,Hombre,104,proyección
+01,Azuay,0107,San Fernando,40 - 44,2023,Mujer,114,proyección
+01,Azuay,0107,San Fernando,40 - 44,2024,Hombre,105,proyección
+01,Azuay,0107,San Fernando,40 - 44,2024,Mujer,115,proyección
+01,Azuay,0107,San Fernando,45 - 49,2022,Hombre,62,estimación
+01,Azuay,0107,San Fernando,45 - 49,2022,Mujer,97,estimación
+01,Azuay,0107,San Fernando,45 - 49,2023,Hombre,62,proyección
+01,Azuay,0107,San Fernando,45 - 49,2023,Mujer,95,proyección
+01,Azuay,0107,San Fernando,45 - 49,2024,Hombre,62,proyección
+01,Azuay,0107,San Fernando,45 - 49,2024,Mujer,96,proyección
+01,Azuay,0107,San Fernando,50 - 54,2022,Hombre,69,estimación
+01,Azuay,0107,San Fernando,50 - 54,2022,Mujer,124,estimación
+01,Azuay,0107,San Fernando,50 - 54,2023,Hombre,69,proyección
+01,Azuay,0107,San Fernando,50 - 54,2023,Mujer,124,proyección
+01,Azuay,0107,San Fernando,50 - 54,2024,Hombre,73,proyección
+01,Azuay,0107,San Fernando,50 - 54,2024,Mujer,124,proyección
+01,Azuay,0107,San Fernando,55 - 59,2022,Hombre,63,estimación
+01,Azuay,0107,San Fernando,55 - 59,2022,Mujer,105,estimación
+01,Azuay,0107,San Fernando,55 - 59,2023,Hombre,64,proyección
+01,Azuay,0107,San Fernando,55 - 59,2023,Mujer,106,proyección
+01,Azuay,0107,San Fernando,55 - 59,2024,Hombre,66,proyección
+01,Azuay,0107,San Fernando,55 - 59,2024,Mujer,109,proyección
+01,Azuay,0107,San Fernando,60 - 64,2022,Hombre,57,estimación
+01,Azuay,0107,San Fernando,60 - 64,2022,Mujer,88,estimación
+01,Azuay,0107,San Fernando,60 - 64,2023,Hombre,57,proyección
+01,Azuay,0107,San Fernando,60 - 64,2023,Mujer,88,proyección
+01,Azuay,0107,San Fernando,60 - 64,2024,Hombre,57,proyección
+01,Azuay,0107,San Fernando,60 - 64,2024,Mujer,89,proyección
+01,Azuay,0107,San Fernando,65 - 69,2022,Hombre,55,estimación
+01,Azuay,0107,San Fernando,65 - 69,2022,Mujer,79,estimación
+01,Azuay,0107,San Fernando,65 - 69,2023,Hombre,55,proyección
+01,Azuay,0107,San Fernando,65 - 69,2023,Mujer,79,proyección
+01,Azuay,0107,San Fernando,65 - 69,2024,Hombre,55,proyección
+01,Azuay,0107,San Fernando,65 - 69,2024,Mujer,79,proyección
+01,Azuay,0107,San Fernando,70 - 74,2022,Hombre,48,estimación
+01,Azuay,0107,San Fernando,70 - 74,2022,Mujer,83,estimación
+01,Azuay,0107,San Fernando,70 - 74,2023,Hombre,47,proyección
+01,Azuay,0107,San Fernando,70 - 74,2023,Mujer,86,proyección
+01,Azuay,0107,San Fernando,70 - 74,2024,Hombre,49,proyección
+01,Azuay,0107,San Fernando,70 - 74,2024,Mujer,88,proyección
+01,Azuay,0107,San Fernando,75 - 79,2022,Hombre,42,estimación
+01,Azuay,0107,San Fernando,75 - 79,2022,Mujer,69,estimación
+01,Azuay,0107,San Fernando,75 - 79,2023,Hombre,43,proyección
+01,Azuay,0107,San Fernando,75 - 79,2023,Mujer,68,proyección
+01,Azuay,0107,San Fernando,75 - 79,2024,Hombre,44,proyección
+01,Azuay,0107,San Fernando,75 - 79,2024,Mujer,69,proyección
+01,Azuay,0107,San Fernando,80 - 84,2022,Hombre,33,estimación
+01,Azuay,0107,San Fernando,80 - 84,2022,Mujer,66,estimación
+01,Azuay,0107,San Fernando,80 - 84,2023,Hombre,33,proyección
+01,Azuay,0107,San Fernando,80 - 84,2023,Mujer,65,proyección
+01,Azuay,0107,San Fernando,80 - 84,2024,Hombre,33,proyección
+01,Azuay,0107,San Fernando,80 - 84,2024,Mujer,66,proyección
+01,Azuay,0107,San Fernando,85 - 89,2022,Hombre,19,estimación
+01,Azuay,0107,San Fernando,85 - 89,2022,Mujer,31,estimación
+01,Azuay,0107,San Fernando,85 - 89,2023,Hombre,16,proyección
+01,Azuay,0107,San Fernando,85 - 89,2023,Mujer,29,proyección
+01,Azuay,0107,San Fernando,85 - 89,2024,Hombre,17,proyección
+01,Azuay,0107,San Fernando,85 - 89,2024,Mujer,25,proyección
+01,Azuay,0107,San Fernando,90 - 94,2022,Hombre,11,estimación
+01,Azuay,0107,San Fernando,90 - 94,2022,Mujer,17,estimación
+01,Azuay,0107,San Fernando,90 - 94,2023,Hombre,12,proyección
+01,Azuay,0107,San Fernando,90 - 94,2023,Mujer,14,proyección
+01,Azuay,0107,San Fernando,90 - 94,2024,Hombre,9,proyección
+01,Azuay,0107,San Fernando,90 - 94,2024,Mujer,14,proyección
+01,Azuay,0107,San Fernando,95 - 99,2022,Hombre,1,estimación
+01,Azuay,0107,San Fernando,95 - 99,2022,Mujer,7,estimación
+01,Azuay,0107,San Fernando,95 - 99,2023,Hombre,1,proyección
+01,Azuay,0107,San Fernando,95 - 99,2023,Mujer,6,proyección
+01,Azuay,0107,San Fernando,95 - 99,2024,Hombre,1,proyección
+01,Azuay,0107,San Fernando,95 - 99,2024,Mujer,6,proyección
+01,Azuay,0107,San Fernando,100 y más,2022,Hombre,0,estimación
+01,Azuay,0107,San Fernando,100 y más,2022,Mujer,2,estimación
+01,Azuay,0107,San Fernando,100 y más,2023,Hombre,0,proyección
+01,Azuay,0107,San Fernando,100 y más,2023,Mujer,2,proyección
+01,Azuay,0107,San Fernando,100 y más,2024,Hombre,0,proyección
+01,Azuay,0107,San Fernando,100 y más,2024,Mujer,2,proyección
+01,Azuay,0108,Santa Isabel,0 - 4,2022,Hombre,1136,estimación
+01,Azuay,0108,Santa Isabel,0 - 4,2022,Mujer,958,estimación
+01,Azuay,0108,Santa Isabel,0 - 4,2023,Hombre,1095,proyección
+01,Azuay,0108,Santa Isabel,0 - 4,2023,Mujer,924,proyección
+01,Azuay,0108,Santa Isabel,0 - 4,2024,Hombre,1057,proyección
+01,Azuay,0108,Santa Isabel,0 - 4,2024,Mujer,892,proyección
+01,Azuay,0108,Santa Isabel,5 - 9,2022,Hombre,1013,estimación
+01,Azuay,0108,Santa Isabel,5 - 9,2022,Mujer,929,estimación
+01,Azuay,0108,Santa Isabel,5 - 9,2023,Hombre,983,proyección
+01,Azuay,0108,Santa Isabel,5 - 9,2023,Mujer,901,proyección
+01,Azuay,0108,Santa Isabel,5 - 9,2024,Hombre,955,proyección
+01,Azuay,0108,Santa Isabel,5 - 9,2024,Mujer,874,proyección
+01,Azuay,0108,Santa Isabel,10 - 14,2022,Hombre,1096,estimación
+01,Azuay,0108,Santa Isabel,10 - 14,2022,Mujer,1054,estimación
+01,Azuay,0108,Santa Isabel,10 - 14,2023,Hombre,1083,proyección
+01,Azuay,0108,Santa Isabel,10 - 14,2023,Mujer,1042,proyección
+01,Azuay,0108,Santa Isabel,10 - 14,2024,Hombre,1066,proyección
+01,Azuay,0108,Santa Isabel,10 - 14,2024,Mujer,1028,proyección
+01,Azuay,0108,Santa Isabel,15 - 19,2022,Hombre,1041,estimación
+01,Azuay,0108,Santa Isabel,15 - 19,2022,Mujer,957,estimación
+01,Azuay,0108,Santa Isabel,15 - 19,2023,Hombre,1026,proyección
+01,Azuay,0108,Santa Isabel,15 - 19,2023,Mujer,944,proyección
+01,Azuay,0108,Santa Isabel,15 - 19,2024,Hombre,1015,proyección
+01,Azuay,0108,Santa Isabel,15 - 19,2024,Mujer,940,proyección
+01,Azuay,0108,Santa Isabel,20 - 24,2022,Hombre,827,estimación
+01,Azuay,0108,Santa Isabel,20 - 24,2022,Mujer,867,estimación
+01,Azuay,0108,Santa Isabel,20 - 24,2023,Hombre,799,proyección
+01,Azuay,0108,Santa Isabel,20 - 24,2023,Mujer,837,proyección
+01,Azuay,0108,Santa Isabel,20 - 24,2024,Hombre,780,proyección
+01,Azuay,0108,Santa Isabel,20 - 24,2024,Mujer,816,proyección
+01,Azuay,0108,Santa Isabel,25 - 29,2022,Hombre,741,estimación
+01,Azuay,0108,Santa Isabel,25 - 29,2022,Mujer,822,estimación
+01,Azuay,0108,Santa Isabel,25 - 29,2023,Hombre,714,proyección
+01,Azuay,0108,Santa Isabel,25 - 29,2023,Mujer,787,proyección
+01,Azuay,0108,Santa Isabel,25 - 29,2024,Hombre,691,proyección
+01,Azuay,0108,Santa Isabel,25 - 29,2024,Mujer,755,proyección
+01,Azuay,0108,Santa Isabel,30 - 34,2022,Hombre,721,estimación
+01,Azuay,0108,Santa Isabel,30 - 34,2022,Mujer,805,estimación
+01,Azuay,0108,Santa Isabel,30 - 34,2023,Hombre,712,proyección
+01,Azuay,0108,Santa Isabel,30 - 34,2023,Mujer,787,proyección
+01,Azuay,0108,Santa Isabel,30 - 34,2024,Hombre,703,proyección
+01,Azuay,0108,Santa Isabel,30 - 34,2024,Mujer,770,proyección
+01,Azuay,0108,Santa Isabel,35 - 39,2022,Hombre,692,estimación
+01,Azuay,0108,Santa Isabel,35 - 39,2022,Mujer,772,estimación
+01,Azuay,0108,Santa Isabel,35 - 39,2023,Hombre,690,proyección
+01,Azuay,0108,Santa Isabel,35 - 39,2023,Mujer,773,proyección
+01,Azuay,0108,Santa Isabel,35 - 39,2024,Hombre,685,proyección
+01,Azuay,0108,Santa Isabel,35 - 39,2024,Mujer,771,proyección
+01,Azuay,0108,Santa Isabel,40 - 44,2022,Hombre,539,estimación
+01,Azuay,0108,Santa Isabel,40 - 44,2022,Mujer,613,estimación
+01,Azuay,0108,Santa Isabel,40 - 44,2023,Hombre,545,proyección
+01,Azuay,0108,Santa Isabel,40 - 44,2023,Mujer,621,proyección
+01,Azuay,0108,Santa Isabel,40 - 44,2024,Hombre,550,proyección
+01,Azuay,0108,Santa Isabel,40 - 44,2024,Mujer,636,proyección
+01,Azuay,0108,Santa Isabel,45 - 49,2022,Hombre,507,estimación
+01,Azuay,0108,Santa Isabel,45 - 49,2022,Mujer,588,estimación
+01,Azuay,0108,Santa Isabel,45 - 49,2023,Hombre,513,proyección
+01,Azuay,0108,Santa Isabel,45 - 49,2023,Mujer,582,proyección
+01,Azuay,0108,Santa Isabel,45 - 49,2024,Hombre,519,proyección
+01,Azuay,0108,Santa Isabel,45 - 49,2024,Mujer,579,proyección
+01,Azuay,0108,Santa Isabel,50 - 54,2022,Hombre,449,estimación
+01,Azuay,0108,Santa Isabel,50 - 54,2022,Mujer,535,estimación
+01,Azuay,0108,Santa Isabel,50 - 54,2023,Hombre,456,proyección
+01,Azuay,0108,Santa Isabel,50 - 54,2023,Mujer,532,proyección
+01,Azuay,0108,Santa Isabel,50 - 54,2024,Hombre,463,proyección
+01,Azuay,0108,Santa Isabel,50 - 54,2024,Mujer,528,proyección
+01,Azuay,0108,Santa Isabel,55 - 59,2022,Hombre,348,estimación
+01,Azuay,0108,Santa Isabel,55 - 59,2022,Mujer,503,estimación
+01,Azuay,0108,Santa Isabel,55 - 59,2023,Hombre,354,proyección
+01,Azuay,0108,Santa Isabel,55 - 59,2023,Mujer,509,proyección
+01,Azuay,0108,Santa Isabel,55 - 59,2024,Hombre,362,proyección
+01,Azuay,0108,Santa Isabel,55 - 59,2024,Mujer,514,proyección
+01,Azuay,0108,Santa Isabel,60 - 64,2022,Hombre,309,estimación
+01,Azuay,0108,Santa Isabel,60 - 64,2022,Mujer,432,estimación
+01,Azuay,0108,Santa Isabel,60 - 64,2023,Hombre,309,proyección
+01,Azuay,0108,Santa Isabel,60 - 64,2023,Mujer,430,proyección
+01,Azuay,0108,Santa Isabel,60 - 64,2024,Hombre,310,proyección
+01,Azuay,0108,Santa Isabel,60 - 64,2024,Mujer,433,proyección
+01,Azuay,0108,Santa Isabel,65 - 69,2022,Hombre,278,estimación
+01,Azuay,0108,Santa Isabel,65 - 69,2022,Mujer,388,estimación
+01,Azuay,0108,Santa Isabel,65 - 69,2023,Hombre,278,proyección
+01,Azuay,0108,Santa Isabel,65 - 69,2023,Mujer,383,proyección
+01,Azuay,0108,Santa Isabel,65 - 69,2024,Hombre,276,proyección
+01,Azuay,0108,Santa Isabel,65 - 69,2024,Mujer,385,proyección
+01,Azuay,0108,Santa Isabel,70 - 74,2022,Hombre,264,estimación
+01,Azuay,0108,Santa Isabel,70 - 74,2022,Mujer,340,estimación
+01,Azuay,0108,Santa Isabel,70 - 74,2023,Hombre,269,proyección
+01,Azuay,0108,Santa Isabel,70 - 74,2023,Mujer,344,proyección
+01,Azuay,0108,Santa Isabel,70 - 74,2024,Hombre,271,proyección
+01,Azuay,0108,Santa Isabel,70 - 74,2024,Mujer,348,proyección
+01,Azuay,0108,Santa Isabel,75 - 79,2022,Hombre,184,estimación
+01,Azuay,0108,Santa Isabel,75 - 79,2022,Mujer,259,estimación
+01,Azuay,0108,Santa Isabel,75 - 79,2023,Hombre,186,proyección
+01,Azuay,0108,Santa Isabel,75 - 79,2023,Mujer,258,proyección
+01,Azuay,0108,Santa Isabel,75 - 79,2024,Hombre,190,proyección
+01,Azuay,0108,Santa Isabel,75 - 79,2024,Mujer,261,proyección
+01,Azuay,0108,Santa Isabel,80 - 84,2022,Hombre,134,estimación
+01,Azuay,0108,Santa Isabel,80 - 84,2022,Mujer,186,estimación
+01,Azuay,0108,Santa Isabel,80 - 84,2023,Hombre,135,proyección
+01,Azuay,0108,Santa Isabel,80 - 84,2023,Mujer,186,proyección
+01,Azuay,0108,Santa Isabel,80 - 84,2024,Hombre,135,proyección
+01,Azuay,0108,Santa Isabel,80 - 84,2024,Mujer,188,proyección
+01,Azuay,0108,Santa Isabel,85 - 89,2022,Hombre,71,estimación
+01,Azuay,0108,Santa Isabel,85 - 89,2022,Mujer,87,estimación
+01,Azuay,0108,Santa Isabel,85 - 89,2023,Hombre,65,proyección
+01,Azuay,0108,Santa Isabel,85 - 89,2023,Mujer,80,proyección
+01,Azuay,0108,Santa Isabel,85 - 89,2024,Hombre,62,proyección
+01,Azuay,0108,Santa Isabel,85 - 89,2024,Mujer,75,proyección
+01,Azuay,0108,Santa Isabel,90 - 94,2022,Hombre,31,estimación
+01,Azuay,0108,Santa Isabel,90 - 94,2022,Mujer,45,estimación
+01,Azuay,0108,Santa Isabel,90 - 94,2023,Hombre,30,proyección
+01,Azuay,0108,Santa Isabel,90 - 94,2023,Mujer,42,proyección
+01,Azuay,0108,Santa Isabel,90 - 94,2024,Hombre,28,proyección
+01,Azuay,0108,Santa Isabel,90 - 94,2024,Mujer,39,proyección
+01,Azuay,0108,Santa Isabel,95 - 99,2022,Hombre,11,estimación
+01,Azuay,0108,Santa Isabel,95 - 99,2022,Mujer,19,estimación
+01,Azuay,0108,Santa Isabel,95 - 99,2023,Hombre,11,proyección
+01,Azuay,0108,Santa Isabel,95 - 99,2023,Mujer,16,proyección
+01,Azuay,0108,Santa Isabel,95 - 99,2024,Hombre,10,proyección
+01,Azuay,0108,Santa Isabel,95 - 99,2024,Mujer,16,proyección
+01,Azuay,0108,Santa Isabel,100 y más,2022,Hombre,3,estimación
+01,Azuay,0108,Santa Isabel,100 y más,2022,Mujer,7,estimación
+01,Azuay,0108,Santa Isabel,100 y más,2023,Hombre,2,proyección
+01,Azuay,0108,Santa Isabel,100 y más,2023,Mujer,7,proyección
+01,Azuay,0108,Santa Isabel,100 y más,2024,Hombre,3,proyección
+01,Azuay,0108,Santa Isabel,100 y más,2024,Mujer,6,proyección
+01,Azuay,0109,Sígsig,0 - 4,2022,Hombre,1405,estimación
+01,Azuay,0109,Sígsig,0 - 4,2022,Mujer,1278,estimación
+01,Azuay,0109,Sígsig,0 - 4,2023,Hombre,1363,proyección
+01,Azuay,0109,Sígsig,0 - 4,2023,Mujer,1241,proyección
+01,Azuay,0109,Sígsig,0 - 4,2024,Hombre,1323,proyección
+01,Azuay,0109,Sígsig,0 - 4,2024,Mujer,1203,proyección
+01,Azuay,0109,Sígsig,5 - 9,2022,Hombre,1384,estimación
+01,Azuay,0109,Sígsig,5 - 9,2022,Mujer,1290,estimación
+01,Azuay,0109,Sígsig,5 - 9,2023,Hombre,1352,proyección
+01,Azuay,0109,Sígsig,5 - 9,2023,Mujer,1257,proyección
+01,Azuay,0109,Sígsig,5 - 9,2024,Hombre,1319,proyección
+01,Azuay,0109,Sígsig,5 - 9,2024,Mujer,1225,proyección
+01,Azuay,0109,Sígsig,10 - 14,2022,Hombre,1386,estimación
+01,Azuay,0109,Sígsig,10 - 14,2022,Mujer,1323,estimación
+01,Azuay,0109,Sígsig,10 - 14,2023,Hombre,1376,proyección
+01,Azuay,0109,Sígsig,10 - 14,2023,Mujer,1315,proyección
+01,Azuay,0109,Sígsig,10 - 14,2024,Hombre,1365,proyección
+01,Azuay,0109,Sígsig,10 - 14,2024,Mujer,1307,proyección
+01,Azuay,0109,Sígsig,15 - 19,2022,Hombre,1225,estimación
+01,Azuay,0109,Sígsig,15 - 19,2022,Mujer,1317,estimación
+01,Azuay,0109,Sígsig,15 - 19,2023,Hombre,1217,proyección
+01,Azuay,0109,Sígsig,15 - 19,2023,Mujer,1311,proyección
+01,Azuay,0109,Sígsig,15 - 19,2024,Hombre,1212,proyección
+01,Azuay,0109,Sígsig,15 - 19,2024,Mujer,1311,proyección
+01,Azuay,0109,Sígsig,20 - 24,2022,Hombre,884,estimación
+01,Azuay,0109,Sígsig,20 - 24,2022,Mujer,1043,estimación
+01,Azuay,0109,Sígsig,20 - 24,2023,Hombre,862,proyección
+01,Azuay,0109,Sígsig,20 - 24,2023,Mujer,1015,proyección
+01,Azuay,0109,Sígsig,20 - 24,2024,Hombre,843,proyección
+01,Azuay,0109,Sígsig,20 - 24,2024,Mujer,996,proyección
+01,Azuay,0109,Sígsig,25 - 29,2022,Hombre,830,estimación
+01,Azuay,0109,Sígsig,25 - 29,2022,Mujer,1076,estimación
+01,Azuay,0109,Sígsig,25 - 29,2023,Hombre,804,proyección
+01,Azuay,0109,Sígsig,25 - 29,2023,Mujer,1035,proyección
+01,Azuay,0109,Sígsig,25 - 29,2024,Hombre,781,proyección
+01,Azuay,0109,Sígsig,25 - 29,2024,Mujer,999,proyección
+01,Azuay,0109,Sígsig,30 - 34,2022,Hombre,721,estimación
+01,Azuay,0109,Sígsig,30 - 34,2022,Mujer,979,estimación
+01,Azuay,0109,Sígsig,30 - 34,2023,Hombre,715,proyección
+01,Azuay,0109,Sígsig,30 - 34,2023,Mujer,965,proyección
+01,Azuay,0109,Sígsig,30 - 34,2024,Hombre,707,proyección
+01,Azuay,0109,Sígsig,30 - 34,2024,Mujer,948,proyección
+01,Azuay,0109,Sígsig,35 - 39,2022,Hombre,601,estimación
+01,Azuay,0109,Sígsig,35 - 39,2022,Mujer,867,estimación
+01,Azuay,0109,Sígsig,35 - 39,2023,Hombre,602,proyección
+01,Azuay,0109,Sígsig,35 - 39,2023,Mujer,871,proyección
+01,Azuay,0109,Sígsig,35 - 39,2024,Hombre,601,proyección
+01,Azuay,0109,Sígsig,35 - 39,2024,Mujer,874,proyección
+01,Azuay,0109,Sígsig,40 - 44,2022,Hombre,525,estimación
+01,Azuay,0109,Sígsig,40 - 44,2022,Mujer,767,estimación
+01,Azuay,0109,Sígsig,40 - 44,2023,Hombre,535,proyección
+01,Azuay,0109,Sígsig,40 - 44,2023,Mujer,783,proyección
+01,Azuay,0109,Sígsig,40 - 44,2024,Hombre,543,proyección
+01,Azuay,0109,Sígsig,40 - 44,2024,Mujer,805,proyección
+01,Azuay,0109,Sígsig,45 - 49,2022,Hombre,545,estimación
+01,Azuay,0109,Sígsig,45 - 49,2022,Mujer,773,estimación
+01,Azuay,0109,Sígsig,45 - 49,2023,Hombre,553,proyección
+01,Azuay,0109,Sígsig,45 - 49,2023,Mujer,767,proyección
+01,Azuay,0109,Sígsig,45 - 49,2024,Hombre,564,proyección
+01,Azuay,0109,Sígsig,45 - 49,2024,Mujer,767,proyección
+01,Azuay,0109,Sígsig,50 - 54,2022,Hombre,484,estimación
+01,Azuay,0109,Sígsig,50 - 54,2022,Mujer,748,estimación
+01,Azuay,0109,Sígsig,50 - 54,2023,Hombre,494,proyección
+01,Azuay,0109,Sígsig,50 - 54,2023,Mujer,748,proyección
+01,Azuay,0109,Sígsig,50 - 54,2024,Hombre,507,proyección
+01,Azuay,0109,Sígsig,50 - 54,2024,Mujer,747,proyección
+01,Azuay,0109,Sígsig,55 - 59,2022,Hombre,354,estimación
+01,Azuay,0109,Sígsig,55 - 59,2022,Mujer,615,estimación
+01,Azuay,0109,Sígsig,55 - 59,2023,Hombre,364,proyección
+01,Azuay,0109,Sígsig,55 - 59,2023,Mujer,624,proyección
+01,Azuay,0109,Sígsig,55 - 59,2024,Hombre,375,proyección
+01,Azuay,0109,Sígsig,55 - 59,2024,Mujer,635,proyección
+01,Azuay,0109,Sígsig,60 - 64,2022,Hombre,341,estimación
+01,Azuay,0109,Sígsig,60 - 64,2022,Mujer,612,estimación
+01,Azuay,0109,Sígsig,60 - 64,2023,Hombre,342,proyección
+01,Azuay,0109,Sígsig,60 - 64,2023,Mujer,613,proyección
+01,Azuay,0109,Sígsig,60 - 64,2024,Hombre,346,proyección
+01,Azuay,0109,Sígsig,60 - 64,2024,Mujer,618,proyección
+01,Azuay,0109,Sígsig,65 - 69,2022,Hombre,282,estimación
+01,Azuay,0109,Sígsig,65 - 69,2022,Mujer,527,estimación
+01,Azuay,0109,Sígsig,65 - 69,2023,Hombre,283,proyección
+01,Azuay,0109,Sígsig,65 - 69,2023,Mujer,527,proyección
+01,Azuay,0109,Sígsig,65 - 69,2024,Hombre,282,proyección
+01,Azuay,0109,Sígsig,65 - 69,2024,Mujer,526,proyección
+01,Azuay,0109,Sígsig,70 - 74,2022,Hombre,273,estimación
+01,Azuay,0109,Sígsig,70 - 74,2022,Mujer,482,estimación
+01,Azuay,0109,Sígsig,70 - 74,2023,Hombre,279,proyección
+01,Azuay,0109,Sígsig,70 - 74,2023,Mujer,491,proyección
+01,Azuay,0109,Sígsig,70 - 74,2024,Hombre,283,proyección
+01,Azuay,0109,Sígsig,70 - 74,2024,Mujer,498,proyección
+01,Azuay,0109,Sígsig,75 - 79,2022,Hombre,215,estimación
+01,Azuay,0109,Sígsig,75 - 79,2022,Mujer,387,estimación
+01,Azuay,0109,Sígsig,75 - 79,2023,Hombre,217,proyección
+01,Azuay,0109,Sígsig,75 - 79,2023,Mujer,391,proyección
+01,Azuay,0109,Sígsig,75 - 79,2024,Hombre,223,proyección
+01,Azuay,0109,Sígsig,75 - 79,2024,Mujer,397,proyección
+01,Azuay,0109,Sígsig,80 - 84,2022,Hombre,153,estimación
+01,Azuay,0109,Sígsig,80 - 84,2022,Mujer,281,estimación
+01,Azuay,0109,Sígsig,80 - 84,2023,Hombre,156,proyección
+01,Azuay,0109,Sígsig,80 - 84,2023,Mujer,281,proyección
+01,Azuay,0109,Sígsig,80 - 84,2024,Hombre,156,proyección
+01,Azuay,0109,Sígsig,80 - 84,2024,Mujer,283,proyección
+01,Azuay,0109,Sígsig,85 - 89,2022,Hombre,77,estimación
+01,Azuay,0109,Sígsig,85 - 89,2022,Mujer,146,estimación
+01,Azuay,0109,Sígsig,85 - 89,2023,Hombre,71,proyección
+01,Azuay,0109,Sígsig,85 - 89,2023,Mujer,135,proyección
+01,Azuay,0109,Sígsig,85 - 89,2024,Hombre,73,proyección
+01,Azuay,0109,Sígsig,85 - 89,2024,Mujer,129,proyección
+01,Azuay,0109,Sígsig,90 - 94,2022,Hombre,38,estimación
+01,Azuay,0109,Sígsig,90 - 94,2022,Mujer,77,estimación
+01,Azuay,0109,Sígsig,90 - 94,2023,Hombre,35,proyección
+01,Azuay,0109,Sígsig,90 - 94,2023,Mujer,69,proyección
+01,Azuay,0109,Sígsig,90 - 94,2024,Hombre,31,proyección
+01,Azuay,0109,Sígsig,90 - 94,2024,Mujer,65,proyección
+01,Azuay,0109,Sígsig,95 - 99,2022,Hombre,11,estimación
+01,Azuay,0109,Sígsig,95 - 99,2022,Mujer,30,estimación
+01,Azuay,0109,Sígsig,95 - 99,2023,Hombre,12,proyección
+01,Azuay,0109,Sígsig,95 - 99,2023,Mujer,30,proyección
+01,Azuay,0109,Sígsig,95 - 99,2024,Hombre,10,proyección
+01,Azuay,0109,Sígsig,95 - 99,2024,Mujer,27,proyección
+01,Azuay,0109,Sígsig,100 y más,2022,Hombre,4,estimación
+01,Azuay,0109,Sígsig,100 y más,2022,Mujer,12,estimación
+01,Azuay,0109,Sígsig,100 y más,2023,Hombre,4,proyección
+01,Azuay,0109,Sígsig,100 y más,2023,Mujer,10,proyección
+01,Azuay,0109,Sígsig,100 y más,2024,Hombre,3,proyección
+01,Azuay,0109,Sígsig,100 y más,2024,Mujer,9,proyección
+01,Azuay,0110,Oña,0 - 4,2022,Hombre,155,estimación
+01,Azuay,0110,Oña,0 - 4,2022,Mujer,169,estimación
+01,Azuay,0110,Oña,0 - 4,2023,Hombre,152,proyección
+01,Azuay,0110,Oña,0 - 4,2023,Mujer,164,proyección
+01,Azuay,0110,Oña,0 - 4,2024,Hombre,148,proyección
+01,Azuay,0110,Oña,0 - 4,2024,Mujer,158,proyección
+01,Azuay,0110,Oña,5 - 9,2022,Hombre,156,estimación
+01,Azuay,0110,Oña,5 - 9,2022,Mujer,149,estimación
+01,Azuay,0110,Oña,5 - 9,2023,Hombre,153,proyección
+01,Azuay,0110,Oña,5 - 9,2023,Mujer,145,proyección
+01,Azuay,0110,Oña,5 - 9,2024,Hombre,148,proyección
+01,Azuay,0110,Oña,5 - 9,2024,Mujer,141,proyección
+01,Azuay,0110,Oña,10 - 14,2022,Hombre,173,estimación
+01,Azuay,0110,Oña,10 - 14,2022,Mujer,158,estimación
+01,Azuay,0110,Oña,10 - 14,2023,Hombre,170,proyección
+01,Azuay,0110,Oña,10 - 14,2023,Mujer,158,proyección
+01,Azuay,0110,Oña,10 - 14,2024,Hombre,169,proyección
+01,Azuay,0110,Oña,10 - 14,2024,Mujer,157,proyección
+01,Azuay,0110,Oña,15 - 19,2022,Hombre,170,estimación
+01,Azuay,0110,Oña,15 - 19,2022,Mujer,146,estimación
+01,Azuay,0110,Oña,15 - 19,2023,Hombre,170,proyección
+01,Azuay,0110,Oña,15 - 19,2023,Mujer,145,proyección
+01,Azuay,0110,Oña,15 - 19,2024,Hombre,168,proyección
+01,Azuay,0110,Oña,15 - 19,2024,Mujer,143,proyección
+01,Azuay,0110,Oña,20 - 24,2022,Hombre,135,estimación
+01,Azuay,0110,Oña,20 - 24,2022,Mujer,144,estimación
+01,Azuay,0110,Oña,20 - 24,2023,Hombre,131,proyección
+01,Azuay,0110,Oña,20 - 24,2023,Mujer,140,proyección
+01,Azuay,0110,Oña,20 - 24,2024,Hombre,128,proyección
+01,Azuay,0110,Oña,20 - 24,2024,Mujer,137,proyección
+01,Azuay,0110,Oña,25 - 29,2022,Hombre,128,estimación
+01,Azuay,0110,Oña,25 - 29,2022,Mujer,137,estimación
+01,Azuay,0110,Oña,25 - 29,2023,Hombre,123,proyección
+01,Azuay,0110,Oña,25 - 29,2023,Mujer,134,proyección
+01,Azuay,0110,Oña,25 - 29,2024,Hombre,119,proyección
+01,Azuay,0110,Oña,25 - 29,2024,Mujer,128,proyección
+01,Azuay,0110,Oña,30 - 34,2022,Hombre,120,estimación
+01,Azuay,0110,Oña,30 - 34,2022,Mujer,139,estimación
+01,Azuay,0110,Oña,30 - 34,2023,Hombre,120,proyección
+01,Azuay,0110,Oña,30 - 34,2023,Mujer,135,proyección
+01,Azuay,0110,Oña,30 - 34,2024,Hombre,118,proyección
+01,Azuay,0110,Oña,30 - 34,2024,Mujer,134,proyección
+01,Azuay,0110,Oña,35 - 39,2022,Hombre,107,estimación
+01,Azuay,0110,Oña,35 - 39,2022,Mujer,109,estimación
+01,Azuay,0110,Oña,35 - 39,2023,Hombre,107,proyección
+01,Azuay,0110,Oña,35 - 39,2023,Mujer,109,proyección
+01,Azuay,0110,Oña,35 - 39,2024,Hombre,107,proyección
+01,Azuay,0110,Oña,35 - 39,2024,Mujer,110,proyección
+01,Azuay,0110,Oña,40 - 44,2022,Hombre,83,estimación
+01,Azuay,0110,Oña,40 - 44,2022,Mujer,85,estimación
+01,Azuay,0110,Oña,40 - 44,2023,Hombre,85,proyección
+01,Azuay,0110,Oña,40 - 44,2023,Mujer,86,proyección
+01,Azuay,0110,Oña,40 - 44,2024,Hombre,85,proyección
+01,Azuay,0110,Oña,40 - 44,2024,Mujer,88,proyección
+01,Azuay,0110,Oña,45 - 49,2022,Hombre,87,estimación
+01,Azuay,0110,Oña,45 - 49,2022,Mujer,100,estimación
+01,Azuay,0110,Oña,45 - 49,2023,Hombre,87,proyección
+01,Azuay,0110,Oña,45 - 49,2023,Mujer,100,proyección
+01,Azuay,0110,Oña,45 - 49,2024,Hombre,88,proyección
+01,Azuay,0110,Oña,45 - 49,2024,Mujer,100,proyección
+01,Azuay,0110,Oña,50 - 54,2022,Hombre,74,estimación
+01,Azuay,0110,Oña,50 - 54,2022,Mujer,90,estimación
+01,Azuay,0110,Oña,50 - 54,2023,Hombre,76,proyección
+01,Azuay,0110,Oña,50 - 54,2023,Mujer,90,proyección
+01,Azuay,0110,Oña,50 - 54,2024,Hombre,79,proyección
+01,Azuay,0110,Oña,50 - 54,2024,Mujer,91,proyección
+01,Azuay,0110,Oña,55 - 59,2022,Hombre,54,estimación
+01,Azuay,0110,Oña,55 - 59,2022,Mujer,77,estimación
+01,Azuay,0110,Oña,55 - 59,2023,Hombre,54,proyección
+01,Azuay,0110,Oña,55 - 59,2023,Mujer,79,proyección
+01,Azuay,0110,Oña,55 - 59,2024,Hombre,55,proyección
+01,Azuay,0110,Oña,55 - 59,2024,Mujer,79,proyección
+01,Azuay,0110,Oña,60 - 64,2022,Hombre,65,estimación
+01,Azuay,0110,Oña,60 - 64,2022,Mujer,87,estimación
+01,Azuay,0110,Oña,60 - 64,2023,Hombre,64,proyección
+01,Azuay,0110,Oña,60 - 64,2023,Mujer,87,proyección
+01,Azuay,0110,Oña,60 - 64,2024,Hombre,65,proyección
+01,Azuay,0110,Oña,60 - 64,2024,Mujer,90,proyección
+01,Azuay,0110,Oña,65 - 69,2022,Hombre,44,estimación
+01,Azuay,0110,Oña,65 - 69,2022,Mujer,99,estimación
+01,Azuay,0110,Oña,65 - 69,2023,Hombre,44,proyección
+01,Azuay,0110,Oña,65 - 69,2023,Mujer,99,proyección
+01,Azuay,0110,Oña,65 - 69,2024,Hombre,43,proyección
+01,Azuay,0110,Oña,65 - 69,2024,Mujer,99,proyección
+01,Azuay,0110,Oña,70 - 74,2022,Hombre,34,estimación
+01,Azuay,0110,Oña,70 - 74,2022,Mujer,75,estimación
+01,Azuay,0110,Oña,70 - 74,2023,Hombre,35,proyección
+01,Azuay,0110,Oña,70 - 74,2023,Mujer,77,proyección
+01,Azuay,0110,Oña,70 - 74,2024,Hombre,37,proyección
+01,Azuay,0110,Oña,70 - 74,2024,Mujer,79,proyección
+01,Azuay,0110,Oña,75 - 79,2022,Hombre,25,estimación
+01,Azuay,0110,Oña,75 - 79,2022,Mujer,57,estimación
+01,Azuay,0110,Oña,75 - 79,2023,Hombre,26,proyección
+01,Azuay,0110,Oña,75 - 79,2023,Mujer,57,proyección
+01,Azuay,0110,Oña,75 - 79,2024,Hombre,27,proyección
+01,Azuay,0110,Oña,75 - 79,2024,Mujer,59,proyección
+01,Azuay,0110,Oña,80 - 84,2022,Hombre,27,estimación
+01,Azuay,0110,Oña,80 - 84,2022,Mujer,42,estimación
+01,Azuay,0110,Oña,80 - 84,2023,Hombre,27,proyección
+01,Azuay,0110,Oña,80 - 84,2023,Mujer,41,proyección
+01,Azuay,0110,Oña,80 - 84,2024,Hombre,28,proyección
+01,Azuay,0110,Oña,80 - 84,2024,Mujer,41,proyección
+01,Azuay,0110,Oña,85 - 89,2022,Hombre,13,estimación
+01,Azuay,0110,Oña,85 - 89,2022,Mujer,26,estimación
+01,Azuay,0110,Oña,85 - 89,2023,Hombre,12,proyección
+01,Azuay,0110,Oña,85 - 89,2023,Mujer,24,proyección
+01,Azuay,0110,Oña,85 - 89,2024,Hombre,12,proyección
+01,Azuay,0110,Oña,85 - 89,2024,Mujer,24,proyección
+01,Azuay,0110,Oña,90 - 94,2022,Hombre,5,estimación
+01,Azuay,0110,Oña,90 - 94,2022,Mujer,15,estimación
+01,Azuay,0110,Oña,90 - 94,2023,Hombre,5,proyección
+01,Azuay,0110,Oña,90 - 94,2023,Mujer,13,proyección
+01,Azuay,0110,Oña,90 - 94,2024,Hombre,4,proyección
+01,Azuay,0110,Oña,90 - 94,2024,Mujer,12,proyección
+01,Azuay,0110,Oña,95 - 99,2022,Hombre,0,estimación
+01,Azuay,0110,Oña,95 - 99,2022,Mujer,4,estimación
+01,Azuay,0110,Oña,95 - 99,2023,Hombre,0,proyección
+01,Azuay,0110,Oña,95 - 99,2023,Mujer,5,proyección
+01,Azuay,0110,Oña,95 - 99,2024,Hombre,0,proyección
+01,Azuay,0110,Oña,95 - 99,2024,Mujer,4,proyección
+01,Azuay,0110,Oña,100 y más,2022,Hombre,0,estimación
+01,Azuay,0110,Oña,100 y más,2022,Mujer,2,estimación
+01,Azuay,0110,Oña,100 y más,2023,Hombre,0,proyección
+01,Azuay,0110,Oña,100 y más,2023,Mujer,2,proyección
+01,Azuay,0110,Oña,100 y más,2024,Hombre,0,proyección
+01,Azuay,0110,Oña,100 y más,2024,Mujer,1,proyección
+01,Azuay,0111,Chordeleg,0 - 4,2022,Hombre,610,estimación
+01,Azuay,0111,Chordeleg,0 - 4,2022,Mujer,653,estimación
+01,Azuay,0111,Chordeleg,0 - 4,2023,Hombre,593,proyección
+01,Azuay,0111,Chordeleg,0 - 4,2023,Mujer,632,proyección
+01,Azuay,0111,Chordeleg,0 - 4,2024,Hombre,576,proyección
+01,Azuay,0111,Chordeleg,0 - 4,2024,Mujer,614,proyección
+01,Azuay,0111,Chordeleg,5 - 9,2022,Hombre,616,estimación
+01,Azuay,0111,Chordeleg,5 - 9,2022,Mujer,599,estimación
+01,Azuay,0111,Chordeleg,5 - 9,2023,Hombre,602,proyección
+01,Azuay,0111,Chordeleg,5 - 9,2023,Mujer,584,proyección
+01,Azuay,0111,Chordeleg,5 - 9,2024,Hombre,587,proyección
+01,Azuay,0111,Chordeleg,5 - 9,2024,Mujer,570,proyección
+01,Azuay,0111,Chordeleg,10 - 14,2022,Hombre,643,estimación
+01,Azuay,0111,Chordeleg,10 - 14,2022,Mujer,648,estimación
+01,Azuay,0111,Chordeleg,10 - 14,2023,Hombre,636,proyección
+01,Azuay,0111,Chordeleg,10 - 14,2023,Mujer,646,proyección
+01,Azuay,0111,Chordeleg,10 - 14,2024,Hombre,632,proyección
+01,Azuay,0111,Chordeleg,10 - 14,2024,Mujer,642,proyección
+01,Azuay,0111,Chordeleg,15 - 19,2022,Hombre,535,estimación
+01,Azuay,0111,Chordeleg,15 - 19,2022,Mujer,525,estimación
+01,Azuay,0111,Chordeleg,15 - 19,2023,Hombre,531,proyección
+01,Azuay,0111,Chordeleg,15 - 19,2023,Mujer,523,proyección
+01,Azuay,0111,Chordeleg,15 - 19,2024,Hombre,530,proyección
+01,Azuay,0111,Chordeleg,15 - 19,2024,Mujer,525,proyección
+01,Azuay,0111,Chordeleg,20 - 24,2022,Hombre,432,estimación
+01,Azuay,0111,Chordeleg,20 - 24,2022,Mujer,504,estimación
+01,Azuay,0111,Chordeleg,20 - 24,2023,Hombre,420,proyección
+01,Azuay,0111,Chordeleg,20 - 24,2023,Mujer,490,proyección
+01,Azuay,0111,Chordeleg,20 - 24,2024,Hombre,412,proyección
+01,Azuay,0111,Chordeleg,20 - 24,2024,Mujer,480,proyección
+01,Azuay,0111,Chordeleg,25 - 29,2022,Hombre,489,estimación
+01,Azuay,0111,Chordeleg,25 - 29,2022,Mujer,550,estimación
+01,Azuay,0111,Chordeleg,25 - 29,2023,Hombre,477,proyección
+01,Azuay,0111,Chordeleg,25 - 29,2023,Mujer,530,proyección
+01,Azuay,0111,Chordeleg,25 - 29,2024,Hombre,463,proyección
+01,Azuay,0111,Chordeleg,25 - 29,2024,Mujer,512,proyección
+01,Azuay,0111,Chordeleg,30 - 34,2022,Hombre,446,estimación
+01,Azuay,0111,Chordeleg,30 - 34,2022,Mujer,543,estimación
+01,Azuay,0111,Chordeleg,30 - 34,2023,Hombre,446,proyección
+01,Azuay,0111,Chordeleg,30 - 34,2023,Mujer,537,proyección
+01,Azuay,0111,Chordeleg,30 - 34,2024,Hombre,438,proyección
+01,Azuay,0111,Chordeleg,30 - 34,2024,Mujer,527,proyección
+01,Azuay,0111,Chordeleg,35 - 39,2022,Hombre,361,estimación
+01,Azuay,0111,Chordeleg,35 - 39,2022,Mujer,485,estimación
+01,Azuay,0111,Chordeleg,35 - 39,2023,Hombre,363,proyección
+01,Azuay,0111,Chordeleg,35 - 39,2023,Mujer,488,proyección
+01,Azuay,0111,Chordeleg,35 - 39,2024,Hombre,361,proyección
+01,Azuay,0111,Chordeleg,35 - 39,2024,Mujer,489,proyección
+01,Azuay,0111,Chordeleg,40 - 44,2022,Hombre,296,estimación
+01,Azuay,0111,Chordeleg,40 - 44,2022,Mujer,360,estimación
+01,Azuay,0111,Chordeleg,40 - 44,2023,Hombre,301,proyección
+01,Azuay,0111,Chordeleg,40 - 44,2023,Mujer,367,proyección
+01,Azuay,0111,Chordeleg,40 - 44,2024,Hombre,307,proyección
+01,Azuay,0111,Chordeleg,40 - 44,2024,Mujer,378,proyección
+01,Azuay,0111,Chordeleg,45 - 49,2022,Hombre,286,estimación
+01,Azuay,0111,Chordeleg,45 - 49,2022,Mujer,311,estimación
+01,Azuay,0111,Chordeleg,45 - 49,2023,Hombre,290,proyección
+01,Azuay,0111,Chordeleg,45 - 49,2023,Mujer,308,proyección
+01,Azuay,0111,Chordeleg,45 - 49,2024,Hombre,297,proyección
+01,Azuay,0111,Chordeleg,45 - 49,2024,Mujer,310,proyección
+01,Azuay,0111,Chordeleg,50 - 54,2022,Hombre,208,estimación
+01,Azuay,0111,Chordeleg,50 - 54,2022,Mujer,353,estimación
+01,Azuay,0111,Chordeleg,50 - 54,2023,Hombre,211,proyección
+01,Azuay,0111,Chordeleg,50 - 54,2023,Mujer,355,proyección
+01,Azuay,0111,Chordeleg,50 - 54,2024,Hombre,218,proyección
+01,Azuay,0111,Chordeleg,50 - 54,2024,Mujer,355,proyección
+01,Azuay,0111,Chordeleg,55 - 59,2022,Hombre,183,estimación
+01,Azuay,0111,Chordeleg,55 - 59,2022,Mujer,287,estimación
+01,Azuay,0111,Chordeleg,55 - 59,2023,Hombre,188,proyección
+01,Azuay,0111,Chordeleg,55 - 59,2023,Mujer,291,proyección
+01,Azuay,0111,Chordeleg,55 - 59,2024,Hombre,195,proyección
+01,Azuay,0111,Chordeleg,55 - 59,2024,Mujer,297,proyección
+01,Azuay,0111,Chordeleg,60 - 64,2022,Hombre,151,estimación
+01,Azuay,0111,Chordeleg,60 - 64,2022,Mujer,255,estimación
+01,Azuay,0111,Chordeleg,60 - 64,2023,Hombre,153,proyección
+01,Azuay,0111,Chordeleg,60 - 64,2023,Mujer,255,proyección
+01,Azuay,0111,Chordeleg,60 - 64,2024,Hombre,154,proyección
+01,Azuay,0111,Chordeleg,60 - 64,2024,Mujer,259,proyección
+01,Azuay,0111,Chordeleg,65 - 69,2022,Hombre,143,estimación
+01,Azuay,0111,Chordeleg,65 - 69,2022,Mujer,223,estimación
+01,Azuay,0111,Chordeleg,65 - 69,2023,Hombre,144,proyección
+01,Azuay,0111,Chordeleg,65 - 69,2023,Mujer,224,proyección
+01,Azuay,0111,Chordeleg,65 - 69,2024,Hombre,143,proyección
+01,Azuay,0111,Chordeleg,65 - 69,2024,Mujer,226,proyección
+01,Azuay,0111,Chordeleg,70 - 74,2022,Hombre,115,estimación
+01,Azuay,0111,Chordeleg,70 - 74,2022,Mujer,183,estimación
+01,Azuay,0111,Chordeleg,70 - 74,2023,Hombre,119,proyección
+01,Azuay,0111,Chordeleg,70 - 74,2023,Mujer,186,proyección
+01,Azuay,0111,Chordeleg,70 - 74,2024,Hombre,121,proyección
+01,Azuay,0111,Chordeleg,70 - 74,2024,Mujer,188,proyección
+01,Azuay,0111,Chordeleg,75 - 79,2022,Hombre,98,estimación
+01,Azuay,0111,Chordeleg,75 - 79,2022,Mujer,159,estimación
+01,Azuay,0111,Chordeleg,75 - 79,2023,Hombre,98,proyección
+01,Azuay,0111,Chordeleg,75 - 79,2023,Mujer,160,proyección
+01,Azuay,0111,Chordeleg,75 - 79,2024,Hombre,101,proyección
+01,Azuay,0111,Chordeleg,75 - 79,2024,Mujer,162,proyección
+01,Azuay,0111,Chordeleg,80 - 84,2022,Hombre,68,estimación
+01,Azuay,0111,Chordeleg,80 - 84,2022,Mujer,117,estimación
+01,Azuay,0111,Chordeleg,80 - 84,2023,Hombre,69,proyección
+01,Azuay,0111,Chordeleg,80 - 84,2023,Mujer,117,proyección
+01,Azuay,0111,Chordeleg,80 - 84,2024,Hombre,69,proyección
+01,Azuay,0111,Chordeleg,80 - 84,2024,Mujer,117,proyección
+01,Azuay,0111,Chordeleg,85 - 89,2022,Hombre,40,estimación
+01,Azuay,0111,Chordeleg,85 - 89,2022,Mujer,76,estimación
+01,Azuay,0111,Chordeleg,85 - 89,2023,Hombre,38,proyección
+01,Azuay,0111,Chordeleg,85 - 89,2023,Mujer,68,proyección
+01,Azuay,0111,Chordeleg,85 - 89,2024,Hombre,37,proyección
+01,Azuay,0111,Chordeleg,85 - 89,2024,Mujer,66,proyección
+01,Azuay,0111,Chordeleg,90 - 94,2022,Hombre,18,estimación
+01,Azuay,0111,Chordeleg,90 - 94,2022,Mujer,40,estimación
+01,Azuay,0111,Chordeleg,90 - 94,2023,Hombre,17,proyección
+01,Azuay,0111,Chordeleg,90 - 94,2023,Mujer,36,proyección
+01,Azuay,0111,Chordeleg,90 - 94,2024,Hombre,16,proyección
+01,Azuay,0111,Chordeleg,90 - 94,2024,Mujer,34,proyección
+01,Azuay,0111,Chordeleg,95 - 99,2022,Hombre,6,estimación
+01,Azuay,0111,Chordeleg,95 - 99,2022,Mujer,14,estimación
+01,Azuay,0111,Chordeleg,95 - 99,2023,Hombre,5,proyección
+01,Azuay,0111,Chordeleg,95 - 99,2023,Mujer,15,proyección
+01,Azuay,0111,Chordeleg,95 - 99,2024,Hombre,4,proyección
+01,Azuay,0111,Chordeleg,95 - 99,2024,Mujer,13,proyección
+01,Azuay,0111,Chordeleg,100 y más,2022,Hombre,2,estimación
+01,Azuay,0111,Chordeleg,100 y más,2022,Mujer,6,estimación
+01,Azuay,0111,Chordeleg,100 y más,2023,Hombre,2,proyección
+01,Azuay,0111,Chordeleg,100 y más,2023,Mujer,6,proyección
+01,Azuay,0111,Chordeleg,100 y más,2024,Hombre,2,proyección
+01,Azuay,0111,Chordeleg,100 y más,2024,Mujer,5,proyección
+01,Azuay,0112,El Pan,0 - 4,2022,Hombre,95,estimación
+01,Azuay,0112,El Pan,0 - 4,2022,Mujer,100,estimación
+01,Azuay,0112,El Pan,0 - 4,2023,Hombre,93,proyección
+01,Azuay,0112,El Pan,0 - 4,2023,Mujer,95,proyección
+01,Azuay,0112,El Pan,0 - 4,2024,Hombre,89,proyección
+01,Azuay,0112,El Pan,0 - 4,2024,Mujer,92,proyección
+01,Azuay,0112,El Pan,5 - 9,2022,Hombre,111,estimación
+01,Azuay,0112,El Pan,5 - 9,2022,Mujer,116,estimación
+01,Azuay,0112,El Pan,5 - 9,2023,Hombre,108,proyección
+01,Azuay,0112,El Pan,5 - 9,2023,Mujer,112,proyección
+01,Azuay,0112,El Pan,5 - 9,2024,Hombre,105,proyección
+01,Azuay,0112,El Pan,5 - 9,2024,Mujer,110,proyección
+01,Azuay,0112,El Pan,10 - 14,2022,Hombre,113,estimación
+01,Azuay,0112,El Pan,10 - 14,2022,Mujer,115,estimación
+01,Azuay,0112,El Pan,10 - 14,2023,Hombre,113,proyección
+01,Azuay,0112,El Pan,10 - 14,2023,Mujer,113,proyección
+01,Azuay,0112,El Pan,10 - 14,2024,Hombre,110,proyección
+01,Azuay,0112,El Pan,10 - 14,2024,Mujer,113,proyección
+01,Azuay,0112,El Pan,15 - 19,2022,Hombre,103,estimación
+01,Azuay,0112,El Pan,15 - 19,2022,Mujer,100,estimación
+01,Azuay,0112,El Pan,15 - 19,2023,Hombre,102,proyección
+01,Azuay,0112,El Pan,15 - 19,2023,Mujer,98,proyección
+01,Azuay,0112,El Pan,15 - 19,2024,Hombre,101,proyección
+01,Azuay,0112,El Pan,15 - 19,2024,Mujer,98,proyección
+01,Azuay,0112,El Pan,20 - 24,2022,Hombre,99,estimación
+01,Azuay,0112,El Pan,20 - 24,2022,Mujer,80,estimación
+01,Azuay,0112,El Pan,20 - 24,2023,Hombre,97,proyección
+01,Azuay,0112,El Pan,20 - 24,2023,Mujer,75,proyección
+01,Azuay,0112,El Pan,20 - 24,2024,Hombre,95,proyección
+01,Azuay,0112,El Pan,20 - 24,2024,Mujer,73,proyección
+01,Azuay,0112,El Pan,25 - 29,2022,Hombre,105,estimación
+01,Azuay,0112,El Pan,25 - 29,2022,Mujer,96,estimación
+01,Azuay,0112,El Pan,25 - 29,2023,Hombre,101,proyección
+01,Azuay,0112,El Pan,25 - 29,2023,Mujer,94,proyección
+01,Azuay,0112,El Pan,25 - 29,2024,Hombre,97,proyección
+01,Azuay,0112,El Pan,25 - 29,2024,Mujer,89,proyección
+01,Azuay,0112,El Pan,30 - 34,2022,Hombre,99,estimación
+01,Azuay,0112,El Pan,30 - 34,2022,Mujer,101,estimación
+01,Azuay,0112,El Pan,30 - 34,2023,Hombre,98,proyección
+01,Azuay,0112,El Pan,30 - 34,2023,Mujer,99,proyección
+01,Azuay,0112,El Pan,30 - 34,2024,Hombre,96,proyección
+01,Azuay,0112,El Pan,30 - 34,2024,Mujer,97,proyección
+01,Azuay,0112,El Pan,35 - 39,2022,Hombre,92,estimación
+01,Azuay,0112,El Pan,35 - 39,2022,Mujer,101,estimación
+01,Azuay,0112,El Pan,35 - 39,2023,Hombre,93,proyección
+01,Azuay,0112,El Pan,35 - 39,2023,Mujer,102,proyección
+01,Azuay,0112,El Pan,35 - 39,2024,Hombre,92,proyección
+01,Azuay,0112,El Pan,35 - 39,2024,Mujer,102,proyección
+01,Azuay,0112,El Pan,40 - 44,2022,Hombre,82,estimación
+01,Azuay,0112,El Pan,40 - 44,2022,Mujer,72,estimación
+01,Azuay,0112,El Pan,40 - 44,2023,Hombre,82,proyección
+01,Azuay,0112,El Pan,40 - 44,2023,Mujer,72,proyección
+01,Azuay,0112,El Pan,40 - 44,2024,Hombre,82,proyección
+01,Azuay,0112,El Pan,40 - 44,2024,Mujer,77,proyección
+01,Azuay,0112,El Pan,45 - 49,2022,Hombre,66,estimación
+01,Azuay,0112,El Pan,45 - 49,2022,Mujer,66,estimación
+01,Azuay,0112,El Pan,45 - 49,2023,Hombre,67,proyección
+01,Azuay,0112,El Pan,45 - 49,2023,Mujer,66,proyección
+01,Azuay,0112,El Pan,45 - 49,2024,Hombre,67,proyección
+01,Azuay,0112,El Pan,45 - 49,2024,Mujer,65,proyección
+01,Azuay,0112,El Pan,50 - 54,2022,Hombre,54,estimación
+01,Azuay,0112,El Pan,50 - 54,2022,Mujer,89,estimación
+01,Azuay,0112,El Pan,50 - 54,2023,Hombre,55,proyección
+01,Azuay,0112,El Pan,50 - 54,2023,Mujer,89,proyección
+01,Azuay,0112,El Pan,50 - 54,2024,Hombre,56,proyección
+01,Azuay,0112,El Pan,50 - 54,2024,Mujer,87,proyección
+01,Azuay,0112,El Pan,55 - 59,2022,Hombre,56,estimación
+01,Azuay,0112,El Pan,55 - 59,2022,Mujer,79,estimación
+01,Azuay,0112,El Pan,55 - 59,2023,Hombre,56,proyección
+01,Azuay,0112,El Pan,55 - 59,2023,Mujer,79,proyección
+01,Azuay,0112,El Pan,55 - 59,2024,Hombre,58,proyección
+01,Azuay,0112,El Pan,55 - 59,2024,Mujer,81,proyección
+01,Azuay,0112,El Pan,60 - 64,2022,Hombre,47,estimación
+01,Azuay,0112,El Pan,60 - 64,2022,Mujer,92,estimación
+01,Azuay,0112,El Pan,60 - 64,2023,Hombre,48,proyección
+01,Azuay,0112,El Pan,60 - 64,2023,Mujer,92,proyección
+01,Azuay,0112,El Pan,60 - 64,2024,Hombre,48,proyección
+01,Azuay,0112,El Pan,60 - 64,2024,Mujer,92,proyección
+01,Azuay,0112,El Pan,65 - 69,2022,Hombre,54,estimación
+01,Azuay,0112,El Pan,65 - 69,2022,Mujer,77,estimación
+01,Azuay,0112,El Pan,65 - 69,2023,Hombre,54,proyección
+01,Azuay,0112,El Pan,65 - 69,2023,Mujer,75,proyección
+01,Azuay,0112,El Pan,65 - 69,2024,Hombre,52,proyección
+01,Azuay,0112,El Pan,65 - 69,2024,Mujer,75,proyección
+01,Azuay,0112,El Pan,70 - 74,2022,Hombre,43,estimación
+01,Azuay,0112,El Pan,70 - 74,2022,Mujer,62,estimación
+01,Azuay,0112,El Pan,70 - 74,2023,Hombre,44,proyección
+01,Azuay,0112,El Pan,70 - 74,2023,Mujer,64,proyección
+01,Azuay,0112,El Pan,70 - 74,2024,Hombre,45,proyección
+01,Azuay,0112,El Pan,70 - 74,2024,Mujer,66,proyección
+01,Azuay,0112,El Pan,75 - 79,2022,Hombre,39,estimación
+01,Azuay,0112,El Pan,75 - 79,2022,Mujer,62,estimación
+01,Azuay,0112,El Pan,75 - 79,2023,Hombre,39,proyección
+01,Azuay,0112,El Pan,75 - 79,2023,Mujer,62,proyección
+01,Azuay,0112,El Pan,75 - 79,2024,Hombre,40,proyección
+01,Azuay,0112,El Pan,75 - 79,2024,Mujer,62,proyección
+01,Azuay,0112,El Pan,80 - 84,2022,Hombre,27,estimación
+01,Azuay,0112,El Pan,80 - 84,2022,Mujer,50,estimación
+01,Azuay,0112,El Pan,80 - 84,2023,Hombre,27,proyección
+01,Azuay,0112,El Pan,80 - 84,2023,Mujer,49,proyección
+01,Azuay,0112,El Pan,80 - 84,2024,Hombre,27,proyección
+01,Azuay,0112,El Pan,80 - 84,2024,Mujer,49,proyección
+01,Azuay,0112,El Pan,85 - 89,2022,Hombre,23,estimación
+01,Azuay,0112,El Pan,85 - 89,2022,Mujer,39,estimación
+01,Azuay,0112,El Pan,85 - 89,2023,Hombre,21,proyección
+01,Azuay,0112,El Pan,85 - 89,2023,Mujer,36,proyección
+01,Azuay,0112,El Pan,85 - 89,2024,Hombre,19,proyección
+01,Azuay,0112,El Pan,85 - 89,2024,Mujer,35,proyección
+01,Azuay,0112,El Pan,90 - 94,2022,Hombre,9,estimación
+01,Azuay,0112,El Pan,90 - 94,2022,Mujer,19,estimación
+01,Azuay,0112,El Pan,90 - 94,2023,Hombre,8,proyección
+01,Azuay,0112,El Pan,90 - 94,2023,Mujer,18,proyección
+01,Azuay,0112,El Pan,90 - 94,2024,Hombre,8,proyección
+01,Azuay,0112,El Pan,90 - 94,2024,Mujer,16,proyección
+01,Azuay,0112,El Pan,95 - 99,2022,Hombre,3,estimación
+01,Azuay,0112,El Pan,95 - 99,2022,Mujer,9,estimación
+01,Azuay,0112,El Pan,95 - 99,2023,Hombre,2,proyección
+01,Azuay,0112,El Pan,95 - 99,2023,Mujer,8,proyección
+01,Azuay,0112,El Pan,95 - 99,2024,Hombre,3,proyección
+01,Azuay,0112,El Pan,95 - 99,2024,Mujer,7,proyección
+01,Azuay,0112,El Pan,100 y más,2022,Hombre,1,estimación
+01,Azuay,0112,El Pan,100 y más,2022,Mujer,3,estimación
+01,Azuay,0112,El Pan,100 y más,2023,Hombre,1,proyección
+01,Azuay,0112,El Pan,100 y más,2023,Mujer,3,proyección
+01,Azuay,0112,El Pan,100 y más,2024,Hombre,1,proyección
+01,Azuay,0112,El Pan,100 y más,2024,Mujer,2,proyección
+01,Azuay,0113,Sevilla de Oro,0 - 4,2022,Hombre,188,estimación
+01,Azuay,0113,Sevilla de Oro,0 - 4,2022,Mujer,188,estimación
+01,Azuay,0113,Sevilla de Oro,0 - 4,2023,Hombre,182,proyección
+01,Azuay,0113,Sevilla de Oro,0 - 4,2023,Mujer,178,proyección
+01,Azuay,0113,Sevilla de Oro,0 - 4,2024,Hombre,173,proyección
+01,Azuay,0113,Sevilla de Oro,0 - 4,2024,Mujer,170,proyección
+01,Azuay,0113,Sevilla de Oro,5 - 9,2022,Hombre,227,estimación
+01,Azuay,0113,Sevilla de Oro,5 - 9,2022,Mujer,196,estimación
+01,Azuay,0113,Sevilla de Oro,5 - 9,2023,Hombre,218,proyección
+01,Azuay,0113,Sevilla de Oro,5 - 9,2023,Mujer,187,proyección
+01,Azuay,0113,Sevilla de Oro,5 - 9,2024,Hombre,208,proyección
+01,Azuay,0113,Sevilla de Oro,5 - 9,2024,Mujer,182,proyección
+01,Azuay,0113,Sevilla de Oro,10 - 14,2022,Hombre,217,estimación
+01,Azuay,0113,Sevilla de Oro,10 - 14,2022,Mujer,263,estimación
+01,Azuay,0113,Sevilla de Oro,10 - 14,2023,Hombre,212,proyección
+01,Azuay,0113,Sevilla de Oro,10 - 14,2023,Mujer,257,proyección
+01,Azuay,0113,Sevilla de Oro,10 - 14,2024,Hombre,207,proyección
+01,Azuay,0113,Sevilla de Oro,10 - 14,2024,Mujer,253,proyección
+01,Azuay,0113,Sevilla de Oro,15 - 19,2022,Hombre,229,estimación
+01,Azuay,0113,Sevilla de Oro,15 - 19,2022,Mujer,189,estimación
+01,Azuay,0113,Sevilla de Oro,15 - 19,2023,Hombre,223,proyección
+01,Azuay,0113,Sevilla de Oro,15 - 19,2023,Mujer,187,proyección
+01,Azuay,0113,Sevilla de Oro,15 - 19,2024,Hombre,220,proyección
+01,Azuay,0113,Sevilla de Oro,15 - 19,2024,Mujer,184,proyección
+01,Azuay,0113,Sevilla de Oro,20 - 24,2022,Hombre,145,estimación
+01,Azuay,0113,Sevilla de Oro,20 - 24,2022,Mujer,166,estimación
+01,Azuay,0113,Sevilla de Oro,20 - 24,2023,Hombre,140,proyección
+01,Azuay,0113,Sevilla de Oro,20 - 24,2023,Mujer,161,proyección
+01,Azuay,0113,Sevilla de Oro,20 - 24,2024,Hombre,137,proyección
+01,Azuay,0113,Sevilla de Oro,20 - 24,2024,Mujer,156,proyección
+01,Azuay,0113,Sevilla de Oro,25 - 29,2022,Hombre,148,estimación
+01,Azuay,0113,Sevilla de Oro,25 - 29,2022,Mujer,170,estimación
+01,Azuay,0113,Sevilla de Oro,25 - 29,2023,Hombre,141,proyección
+01,Azuay,0113,Sevilla de Oro,25 - 29,2023,Mujer,163,proyección
+01,Azuay,0113,Sevilla de Oro,25 - 29,2024,Hombre,136,proyección
+01,Azuay,0113,Sevilla de Oro,25 - 29,2024,Mujer,156,proyección
+01,Azuay,0113,Sevilla de Oro,30 - 34,2022,Hombre,170,estimación
+01,Azuay,0113,Sevilla de Oro,30 - 34,2022,Mujer,184,estimación
+01,Azuay,0113,Sevilla de Oro,30 - 34,2023,Hombre,166,proyección
+01,Azuay,0113,Sevilla de Oro,30 - 34,2023,Mujer,181,proyección
+01,Azuay,0113,Sevilla de Oro,30 - 34,2024,Hombre,163,proyección
+01,Azuay,0113,Sevilla de Oro,30 - 34,2024,Mujer,175,proyección
+01,Azuay,0113,Sevilla de Oro,35 - 39,2022,Hombre,180,estimación
+01,Azuay,0113,Sevilla de Oro,35 - 39,2022,Mujer,171,estimación
+01,Azuay,0113,Sevilla de Oro,35 - 39,2023,Hombre,176,proyección
+01,Azuay,0113,Sevilla de Oro,35 - 39,2023,Mujer,171,proyección
+01,Azuay,0113,Sevilla de Oro,35 - 39,2024,Hombre,174,proyección
+01,Azuay,0113,Sevilla de Oro,35 - 39,2024,Mujer,167,proyección
+01,Azuay,0113,Sevilla de Oro,40 - 44,2022,Hombre,150,estimación
+01,Azuay,0113,Sevilla de Oro,40 - 44,2022,Mujer,146,estimación
+01,Azuay,0113,Sevilla de Oro,40 - 44,2023,Hombre,151,proyección
+01,Azuay,0113,Sevilla de Oro,40 - 44,2023,Mujer,146,proyección
+01,Azuay,0113,Sevilla de Oro,40 - 44,2024,Hombre,152,proyección
+01,Azuay,0113,Sevilla de Oro,40 - 44,2024,Mujer,150,proyección
+01,Azuay,0113,Sevilla de Oro,45 - 49,2022,Hombre,126,estimación
+01,Azuay,0113,Sevilla de Oro,45 - 49,2022,Mujer,142,estimación
+01,Azuay,0113,Sevilla de Oro,45 - 49,2023,Hombre,126,proyección
+01,Azuay,0113,Sevilla de Oro,45 - 49,2023,Mujer,139,proyección
+01,Azuay,0113,Sevilla de Oro,45 - 49,2024,Hombre,126,proyección
+01,Azuay,0113,Sevilla de Oro,45 - 49,2024,Mujer,137,proyección
+01,Azuay,0113,Sevilla de Oro,50 - 54,2022,Hombre,95,estimación
+01,Azuay,0113,Sevilla de Oro,50 - 54,2022,Mujer,136,estimación
+01,Azuay,0113,Sevilla de Oro,50 - 54,2023,Hombre,96,proyección
+01,Azuay,0113,Sevilla de Oro,50 - 54,2023,Mujer,135,proyección
+01,Azuay,0113,Sevilla de Oro,50 - 54,2024,Hombre,98,proyección
+01,Azuay,0113,Sevilla de Oro,50 - 54,2024,Mujer,134,proyección
+01,Azuay,0113,Sevilla de Oro,55 - 59,2022,Hombre,100,estimación
+01,Azuay,0113,Sevilla de Oro,55 - 59,2022,Mujer,99,estimación
+01,Azuay,0113,Sevilla de Oro,55 - 59,2023,Hombre,103,proyección
+01,Azuay,0113,Sevilla de Oro,55 - 59,2023,Mujer,98,proyección
+01,Azuay,0113,Sevilla de Oro,55 - 59,2024,Hombre,104,proyección
+01,Azuay,0113,Sevilla de Oro,55 - 59,2024,Mujer,99,proyección
+01,Azuay,0113,Sevilla de Oro,60 - 64,2022,Hombre,73,estimación
+01,Azuay,0113,Sevilla de Oro,60 - 64,2022,Mujer,99,estimación
+01,Azuay,0113,Sevilla de Oro,60 - 64,2023,Hombre,73,proyección
+01,Azuay,0113,Sevilla de Oro,60 - 64,2023,Mujer,97,proyección
+01,Azuay,0113,Sevilla de Oro,60 - 64,2024,Hombre,71,proyección
+01,Azuay,0113,Sevilla de Oro,60 - 64,2024,Mujer,97,proyección
+01,Azuay,0113,Sevilla de Oro,65 - 69,2022,Hombre,67,estimación
+01,Azuay,0113,Sevilla de Oro,65 - 69,2022,Mujer,103,estimación
+01,Azuay,0113,Sevilla de Oro,65 - 69,2023,Hombre,65,proyección
+01,Azuay,0113,Sevilla de Oro,65 - 69,2023,Mujer,102,proyección
+01,Azuay,0113,Sevilla de Oro,65 - 69,2024,Hombre,65,proyección
+01,Azuay,0113,Sevilla de Oro,65 - 69,2024,Mujer,102,proyección
+01,Azuay,0113,Sevilla de Oro,70 - 74,2022,Hombre,58,estimación
+01,Azuay,0113,Sevilla de Oro,70 - 74,2022,Mujer,94,estimación
+01,Azuay,0113,Sevilla de Oro,70 - 74,2023,Hombre,57,proyección
+01,Azuay,0113,Sevilla de Oro,70 - 74,2023,Mujer,97,proyección
+01,Azuay,0113,Sevilla de Oro,70 - 74,2024,Hombre,57,proyección
+01,Azuay,0113,Sevilla de Oro,70 - 74,2024,Mujer,97,proyección
+01,Azuay,0113,Sevilla de Oro,75 - 79,2022,Hombre,43,estimación
+01,Azuay,0113,Sevilla de Oro,75 - 79,2022,Mujer,61,estimación
+01,Azuay,0113,Sevilla de Oro,75 - 79,2023,Hombre,44,proyección
+01,Azuay,0113,Sevilla de Oro,75 - 79,2023,Mujer,61,proyección
+01,Azuay,0113,Sevilla de Oro,75 - 79,2024,Hombre,47,proyección
+01,Azuay,0113,Sevilla de Oro,75 - 79,2024,Mujer,61,proyección
+01,Azuay,0113,Sevilla de Oro,80 - 84,2022,Hombre,29,estimación
+01,Azuay,0113,Sevilla de Oro,80 - 84,2022,Mujer,52,estimación
+01,Azuay,0113,Sevilla de Oro,80 - 84,2023,Hombre,29,proyección
+01,Azuay,0113,Sevilla de Oro,80 - 84,2023,Mujer,50,proyección
+01,Azuay,0113,Sevilla de Oro,80 - 84,2024,Hombre,29,proyección
+01,Azuay,0113,Sevilla de Oro,80 - 84,2024,Mujer,51,proyección
+01,Azuay,0113,Sevilla de Oro,85 - 89,2022,Hombre,24,estimación
+01,Azuay,0113,Sevilla de Oro,85 - 89,2022,Mujer,32,estimación
+01,Azuay,0113,Sevilla de Oro,85 - 89,2023,Hombre,23,proyección
+01,Azuay,0113,Sevilla de Oro,85 - 89,2023,Mujer,30,proyección
+01,Azuay,0113,Sevilla de Oro,85 - 89,2024,Hombre,22,proyección
+01,Azuay,0113,Sevilla de Oro,85 - 89,2024,Mujer,26,proyección
+01,Azuay,0113,Sevilla de Oro,90 - 94,2022,Hombre,9,estimación
+01,Azuay,0113,Sevilla de Oro,90 - 94,2022,Mujer,19,estimación
+01,Azuay,0113,Sevilla de Oro,90 - 94,2023,Hombre,8,proyección
+01,Azuay,0113,Sevilla de Oro,90 - 94,2023,Mujer,16,proyección
+01,Azuay,0113,Sevilla de Oro,90 - 94,2024,Hombre,8,proyección
+01,Azuay,0113,Sevilla de Oro,90 - 94,2024,Mujer,15,proyección
+01,Azuay,0113,Sevilla de Oro,95 - 99,2022,Hombre,3,estimación
+01,Azuay,0113,Sevilla de Oro,95 - 99,2022,Mujer,5,estimación
+01,Azuay,0113,Sevilla de Oro,95 - 99,2023,Hombre,2,proyección
+01,Azuay,0113,Sevilla de Oro,95 - 99,2023,Mujer,4,proyección
+01,Azuay,0113,Sevilla de Oro,95 - 99,2024,Hombre,2,proyección
+01,Azuay,0113,Sevilla de Oro,95 - 99,2024,Mujer,6,proyección
+01,Azuay,0113,Sevilla de Oro,100 y más,2022,Hombre,1,estimación
+01,Azuay,0113,Sevilla de Oro,100 y más,2022,Mujer,3,estimación
+01,Azuay,0113,Sevilla de Oro,100 y más,2023,Hombre,1,proyección
+01,Azuay,0113,Sevilla de Oro,100 y más,2023,Mujer,3,proyección
+01,Azuay,0113,Sevilla de Oro,100 y más,2024,Hombre,1,proyección
+01,Azuay,0113,Sevilla de Oro,100 y más,2024,Mujer,3,proyección
+01,Azuay,0114,Guachapala,0 - 4,2022,Hombre,175,estimación
+01,Azuay,0114,Guachapala,0 - 4,2022,Mujer,136,estimación
+01,Azuay,0114,Guachapala,0 - 4,2023,Hombre,170,proyección
+01,Azuay,0114,Guachapala,0 - 4,2023,Mujer,133,proyección
+01,Azuay,0114,Guachapala,0 - 4,2024,Hombre,166,proyección
+01,Azuay,0114,Guachapala,0 - 4,2024,Mujer,130,proyección
+01,Azuay,0114,Guachapala,5 - 9,2022,Hombre,169,estimación
+01,Azuay,0114,Guachapala,5 - 9,2022,Mujer,145,estimación
+01,Azuay,0114,Guachapala,5 - 9,2023,Hombre,165,proyección
+01,Azuay,0114,Guachapala,5 - 9,2023,Mujer,143,proyección
+01,Azuay,0114,Guachapala,5 - 9,2024,Hombre,163,proyección
+01,Azuay,0114,Guachapala,5 - 9,2024,Mujer,140,proyección
+01,Azuay,0114,Guachapala,10 - 14,2022,Hombre,164,estimación
+01,Azuay,0114,Guachapala,10 - 14,2022,Mujer,186,estimación
+01,Azuay,0114,Guachapala,10 - 14,2023,Hombre,163,proyección
+01,Azuay,0114,Guachapala,10 - 14,2023,Mujer,186,proyección
+01,Azuay,0114,Guachapala,10 - 14,2024,Hombre,163,proyección
+01,Azuay,0114,Guachapala,10 - 14,2024,Mujer,187,proyección
+01,Azuay,0114,Guachapala,15 - 19,2022,Hombre,162,estimación
+01,Azuay,0114,Guachapala,15 - 19,2022,Mujer,150,estimación
+01,Azuay,0114,Guachapala,15 - 19,2023,Hombre,162,proyección
+01,Azuay,0114,Guachapala,15 - 19,2023,Mujer,150,proyección
+01,Azuay,0114,Guachapala,15 - 19,2024,Hombre,162,proyección
+01,Azuay,0114,Guachapala,15 - 19,2024,Mujer,151,proyección
+01,Azuay,0114,Guachapala,20 - 24,2022,Hombre,140,estimación
+01,Azuay,0114,Guachapala,20 - 24,2022,Mujer,139,estimación
+01,Azuay,0114,Guachapala,20 - 24,2023,Hombre,137,proyección
+01,Azuay,0114,Guachapala,20 - 24,2023,Mujer,136,proyección
+01,Azuay,0114,Guachapala,20 - 24,2024,Hombre,134,proyección
+01,Azuay,0114,Guachapala,20 - 24,2024,Mujer,135,proyección
+01,Azuay,0114,Guachapala,25 - 29,2022,Hombre,130,estimación
+01,Azuay,0114,Guachapala,25 - 29,2022,Mujer,135,estimación
+01,Azuay,0114,Guachapala,25 - 29,2023,Hombre,129,proyección
+01,Azuay,0114,Guachapala,25 - 29,2023,Mujer,133,proyección
+01,Azuay,0114,Guachapala,25 - 29,2024,Hombre,125,proyección
+01,Azuay,0114,Guachapala,25 - 29,2024,Mujer,129,proyección
+01,Azuay,0114,Guachapala,30 - 34,2022,Hombre,131,estimación
+01,Azuay,0114,Guachapala,30 - 34,2022,Mujer,138,estimación
+01,Azuay,0114,Guachapala,30 - 34,2023,Hombre,131,proyección
+01,Azuay,0114,Guachapala,30 - 34,2023,Mujer,138,proyección
+01,Azuay,0114,Guachapala,30 - 34,2024,Hombre,129,proyección
+01,Azuay,0114,Guachapala,30 - 34,2024,Mujer,138,proyección
+01,Azuay,0114,Guachapala,35 - 39,2022,Hombre,133,estimación
+01,Azuay,0114,Guachapala,35 - 39,2022,Mujer,147,estimación
+01,Azuay,0114,Guachapala,35 - 39,2023,Hombre,135,proyección
+01,Azuay,0114,Guachapala,35 - 39,2023,Mujer,149,proyección
+01,Azuay,0114,Guachapala,35 - 39,2024,Hombre,135,proyección
+01,Azuay,0114,Guachapala,35 - 39,2024,Mujer,150,proyección
+01,Azuay,0114,Guachapala,40 - 44,2022,Hombre,124,estimación
+01,Azuay,0114,Guachapala,40 - 44,2022,Mujer,109,estimación
+01,Azuay,0114,Guachapala,40 - 44,2023,Hombre,129,proyección
+01,Azuay,0114,Guachapala,40 - 44,2023,Mujer,113,proyección
+01,Azuay,0114,Guachapala,40 - 44,2024,Hombre,131,proyección
+01,Azuay,0114,Guachapala,40 - 44,2024,Mujer,118,proyección
+01,Azuay,0114,Guachapala,45 - 49,2022,Hombre,67,estimación
+01,Azuay,0114,Guachapala,45 - 49,2022,Mujer,90,estimación
+01,Azuay,0114,Guachapala,45 - 49,2023,Hombre,68,proyección
+01,Azuay,0114,Guachapala,45 - 49,2023,Mujer,90,proyección
+01,Azuay,0114,Guachapala,45 - 49,2024,Hombre,69,proyección
+01,Azuay,0114,Guachapala,45 - 49,2024,Mujer,91,proyección
+01,Azuay,0114,Guachapala,50 - 54,2022,Hombre,85,estimación
+01,Azuay,0114,Guachapala,50 - 54,2022,Mujer,88,estimación
+01,Azuay,0114,Guachapala,50 - 54,2023,Hombre,87,proyección
+01,Azuay,0114,Guachapala,50 - 54,2023,Mujer,88,proyección
+01,Azuay,0114,Guachapala,50 - 54,2024,Hombre,90,proyección
+01,Azuay,0114,Guachapala,50 - 54,2024,Mujer,89,proyección
+01,Azuay,0114,Guachapala,55 - 59,2022,Hombre,59,estimación
+01,Azuay,0114,Guachapala,55 - 59,2022,Mujer,89,estimación
+01,Azuay,0114,Guachapala,55 - 59,2023,Hombre,61,proyección
+01,Azuay,0114,Guachapala,55 - 59,2023,Mujer,90,proyección
+01,Azuay,0114,Guachapala,55 - 59,2024,Hombre,63,proyección
+01,Azuay,0114,Guachapala,55 - 59,2024,Mujer,91,proyección
+01,Azuay,0114,Guachapala,60 - 64,2022,Hombre,46,estimación
+01,Azuay,0114,Guachapala,60 - 64,2022,Mujer,83,estimación
+01,Azuay,0114,Guachapala,60 - 64,2023,Hombre,46,proyección
+01,Azuay,0114,Guachapala,60 - 64,2023,Mujer,83,proyección
+01,Azuay,0114,Guachapala,60 - 64,2024,Hombre,49,proyección
+01,Azuay,0114,Guachapala,60 - 64,2024,Mujer,88,proyección
+01,Azuay,0114,Guachapala,65 - 69,2022,Hombre,33,estimación
+01,Azuay,0114,Guachapala,65 - 69,2022,Mujer,61,estimación
+01,Azuay,0114,Guachapala,65 - 69,2023,Hombre,33,proyección
+01,Azuay,0114,Guachapala,65 - 69,2023,Mujer,61,proyección
+01,Azuay,0114,Guachapala,65 - 69,2024,Hombre,33,proyección
+01,Azuay,0114,Guachapala,65 - 69,2024,Mujer,62,proyección
+01,Azuay,0114,Guachapala,70 - 74,2022,Hombre,52,estimación
+01,Azuay,0114,Guachapala,70 - 74,2022,Mujer,53,estimación
+01,Azuay,0114,Guachapala,70 - 74,2023,Hombre,53,proyección
+01,Azuay,0114,Guachapala,70 - 74,2023,Mujer,55,proyección
+01,Azuay,0114,Guachapala,70 - 74,2024,Hombre,54,proyección
+01,Azuay,0114,Guachapala,70 - 74,2024,Mujer,55,proyección
+01,Azuay,0114,Guachapala,75 - 79,2022,Hombre,31,estimación
+01,Azuay,0114,Guachapala,75 - 79,2022,Mujer,41,estimación
+01,Azuay,0114,Guachapala,75 - 79,2023,Hombre,32,proyección
+01,Azuay,0114,Guachapala,75 - 79,2023,Mujer,41,proyección
+01,Azuay,0114,Guachapala,75 - 79,2024,Hombre,34,proyección
+01,Azuay,0114,Guachapala,75 - 79,2024,Mujer,41,proyección
+01,Azuay,0114,Guachapala,80 - 84,2022,Hombre,31,estimación
+01,Azuay,0114,Guachapala,80 - 84,2022,Mujer,52,estimación
+01,Azuay,0114,Guachapala,80 - 84,2023,Hombre,32,proyección
+01,Azuay,0114,Guachapala,80 - 84,2023,Mujer,52,proyección
+01,Azuay,0114,Guachapala,80 - 84,2024,Hombre,32,proyección
+01,Azuay,0114,Guachapala,80 - 84,2024,Mujer,54,proyección
+01,Azuay,0114,Guachapala,85 - 89,2022,Hombre,18,estimación
+01,Azuay,0114,Guachapala,85 - 89,2022,Mujer,28,estimación
+01,Azuay,0114,Guachapala,85 - 89,2023,Hombre,17,proyección
+01,Azuay,0114,Guachapala,85 - 89,2023,Mujer,25,proyección
+01,Azuay,0114,Guachapala,85 - 89,2024,Hombre,17,proyección
+01,Azuay,0114,Guachapala,85 - 89,2024,Mujer,23,proyección
+01,Azuay,0114,Guachapala,90 - 94,2022,Hombre,6,estimación
+01,Azuay,0114,Guachapala,90 - 94,2022,Mujer,15,estimación
+01,Azuay,0114,Guachapala,90 - 94,2023,Hombre,6,proyección
+01,Azuay,0114,Guachapala,90 - 94,2023,Mujer,15,proyección
+01,Azuay,0114,Guachapala,90 - 94,2024,Hombre,5,proyección
+01,Azuay,0114,Guachapala,90 - 94,2024,Mujer,14,proyección
+01,Azuay,0114,Guachapala,95 - 99,2022,Hombre,1,estimación
+01,Azuay,0114,Guachapala,95 - 99,2022,Mujer,4,estimación
+01,Azuay,0114,Guachapala,95 - 99,2023,Hombre,1,proyección
+01,Azuay,0114,Guachapala,95 - 99,2023,Mujer,4,proyección
+01,Azuay,0114,Guachapala,95 - 99,2024,Hombre,1,proyección
+01,Azuay,0114,Guachapala,95 - 99,2024,Mujer,4,proyección
+01,Azuay,0114,Guachapala,100 y más,2022,Hombre,1,estimación
+01,Azuay,0114,Guachapala,100 y más,2022,Mujer,3,estimación
+01,Azuay,0114,Guachapala,100 y más,2023,Hombre,1,proyección
+01,Azuay,0114,Guachapala,100 y más,2023,Mujer,2,proyección
+01,Azuay,0114,Guachapala,100 y más,2024,Hombre,1,proyección
+01,Azuay,0114,Guachapala,100 y más,2024,Mujer,2,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,0 - 4,2022,Hombre,1518,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,0 - 4,2022,Mujer,1451,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,0 - 4,2023,Hombre,1513,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,0 - 4,2023,Mujer,1446,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,0 - 4,2024,Hombre,1510,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,0 - 4,2024,Mujer,1442,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,5 - 9,2022,Hombre,1224,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,5 - 9,2022,Mujer,1193,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,5 - 9,2023,Hombre,1227,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,5 - 9,2023,Mujer,1196,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,5 - 9,2024,Hombre,1230,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,5 - 9,2024,Mujer,1196,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,10 - 14,2022,Hombre,1231,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,10 - 14,2022,Mujer,1155,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,10 - 14,2023,Hombre,1256,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,10 - 14,2023,Mujer,1183,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,10 - 14,2024,Hombre,1276,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,10 - 14,2024,Mujer,1205,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,15 - 19,2022,Hombre,1088,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,15 - 19,2022,Mujer,1161,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,15 - 19,2023,Hombre,1110,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,15 - 19,2023,Mujer,1189,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,15 - 19,2024,Hombre,1135,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,15 - 19,2024,Mujer,1222,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,20 - 24,2022,Hombre,1090,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,20 - 24,2022,Mujer,1155,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,20 - 24,2023,Hombre,1088,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,20 - 24,2023,Mujer,1154,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,20 - 24,2024,Hombre,1093,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,20 - 24,2024,Mujer,1160,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,25 - 29,2022,Hombre,1149,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,25 - 29,2022,Mujer,1090,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,25 - 29,2023,Hombre,1146,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,25 - 29,2023,Mujer,1080,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,25 - 29,2024,Hombre,1137,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,25 - 29,2024,Mujer,1072,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,30 - 34,2022,Hombre,1084,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,30 - 34,2022,Mujer,1097,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,30 - 34,2023,Hombre,1108,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,30 - 34,2023,Mujer,1111,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,30 - 34,2024,Hombre,1126,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,30 - 34,2024,Mujer,1121,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,35 - 39,2022,Hombre,878,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,35 - 39,2022,Mujer,910,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,35 - 39,2023,Hombre,905,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,35 - 39,2023,Mujer,942,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,35 - 39,2024,Hombre,926,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,35 - 39,2024,Mujer,969,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,40 - 44,2022,Hombre,704,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,40 - 44,2022,Mujer,699,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,40 - 44,2023,Hombre,735,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,40 - 44,2023,Mujer,735,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,40 - 44,2024,Hombre,769,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,40 - 44,2024,Mujer,776,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,45 - 49,2022,Hombre,569,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,45 - 49,2022,Mujer,490,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,45 - 49,2023,Hombre,596,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,45 - 49,2023,Mujer,500,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,45 - 49,2024,Hombre,620,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,45 - 49,2024,Mujer,514,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,50 - 54,2022,Hombre,436,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,50 - 54,2022,Mujer,429,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,50 - 54,2023,Hombre,460,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,50 - 54,2023,Mujer,442,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,50 - 54,2024,Hombre,486,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,50 - 54,2024,Mujer,452,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,55 - 59,2022,Hombre,333,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,55 - 59,2022,Mujer,323,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,55 - 59,2023,Hombre,353,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,55 - 59,2023,Mujer,341,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,55 - 59,2024,Hombre,373,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,55 - 59,2024,Mujer,356,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,60 - 64,2022,Hombre,208,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,60 - 64,2022,Mujer,207,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,60 - 64,2023,Hombre,215,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,60 - 64,2023,Mujer,216,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,60 - 64,2024,Hombre,222,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,60 - 64,2024,Mujer,224,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,65 - 69,2022,Hombre,159,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,65 - 69,2022,Mujer,182,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,65 - 69,2023,Hombre,163,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,65 - 69,2023,Mujer,186,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,65 - 69,2024,Hombre,168,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,65 - 69,2024,Mujer,193,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,70 - 74,2022,Hombre,99,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,70 - 74,2022,Mujer,137,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,70 - 74,2023,Hombre,105,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,70 - 74,2023,Mujer,144,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,70 - 74,2024,Hombre,109,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,70 - 74,2024,Mujer,149,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,75 - 79,2022,Hombre,80,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,75 - 79,2022,Mujer,100,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,75 - 79,2023,Hombre,82,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,75 - 79,2023,Mujer,104,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,75 - 79,2024,Hombre,87,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,75 - 79,2024,Mujer,110,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,80 - 84,2022,Hombre,42,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,80 - 84,2022,Mujer,59,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,80 - 84,2023,Hombre,44,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,80 - 84,2023,Mujer,60,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,80 - 84,2024,Hombre,46,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,80 - 84,2024,Mujer,61,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,85 - 89,2022,Hombre,27,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,85 - 89,2022,Mujer,28,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,85 - 89,2023,Hombre,26,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,85 - 89,2023,Mujer,27,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,85 - 89,2024,Hombre,25,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,85 - 89,2024,Mujer,27,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,90 - 94,2022,Hombre,12,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,90 - 94,2022,Mujer,15,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,90 - 94,2023,Hombre,13,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,90 - 94,2023,Mujer,14,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,90 - 94,2024,Hombre,12,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,90 - 94,2024,Mujer,13,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,95 - 99,2022,Hombre,3,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,95 - 99,2022,Mujer,6,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,95 - 99,2023,Hombre,3,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,95 - 99,2023,Mujer,5,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,95 - 99,2024,Hombre,4,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,95 - 99,2024,Mujer,5,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,100 y más,2022,Hombre,2,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,100 y más,2022,Mujer,2,estimación
+01,Azuay,0115,Camilo Ponce Enríquez,100 y más,2023,Hombre,1,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,100 y más,2023,Mujer,2,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,100 y más,2024,Hombre,1,proyección
+01,Azuay,0115,Camilo Ponce Enríquez,100 y más,2024,Mujer,2,proyección
