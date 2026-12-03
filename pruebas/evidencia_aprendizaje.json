@@ -1,0 +1,56 @@
+{
+  "clasificacion_inicial": [
+    {
+      "agregacion": "suma",
+      "columna": "habitantes",
+      "concepto": "poblacion",
+      "descripcion": "Se suma entre categorías excluyentes dentro de un mismo año.",
+      "origen": "fuente",
+      "rol": "medida",
+      "tipo": "entero"
+    },
+    {
+      "columna": "unidad_poblacion",
+      "origen": "desconocida"
+    },
+    {
+      "agregacion": "ninguna",
+      "columna": "provincia",
+      "concepto": "provincia",
+      "descripcion": "Nombre de provincia. La extracción solo incluye Azuay.",
+      "origen": "fuente",
+      "rol": "dimension",
+      "tipo": "texto"
+    }
+  ],
+  "datos_registrados": {
+    "dataset": "poblacion",
+    "columna": "unidad_poblacion",
+    "rol": "atributo",
+    "tipo": "texto",
+    "agregacion": "ninguna",
+    "concepto": "",
+    "descripcion": "Número de personas."
+  },
+  "estado_registro": "guardada",
+  "atributos_despues_de_reiniciar": [
+    {
+      "agregacion": "ninguna",
+      "columna": "clase_cifra",
+      "concepto": "clase_cifra",
+      "descripcion": "Estimación o proyección según el encabezado del año en la fuente.",
+      "origen": "fuente",
+      "rol": "atributo",
+      "tipo": "texto"
+    },
+    {
+      "agregacion": "ninguna",
+      "columna": "unidad_poblacion",
+      "concepto": "sin_concepto",
+      "descripcion": "Número de personas.",
+      "origen": "aprendida",
+      "rol": "atributo",
+      "tipo": "texto"
+    }
+  ]
+}

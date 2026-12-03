@@ -1,0 +1,22 @@
+dataset,columna,esperado,justificacion
+poblacion,codigo_provincia,false,Identificador geográfico
+poblacion,provincia,false,Etiqueta geográfica
+poblacion,codigo_canton,false,Identificador geográfico
+poblacion,canton,false,Etiqueta geográfica
+poblacion,grupo_edad,false,Categoría de edad
+poblacion,anio,false,Dimensión temporal
+poblacion,sexo,false,Categoría de la observación
+poblacion,habitantes,true,Conteo de grupos disjuntos dentro del mismo año
+poblacion,clase_cifra,false,Metadato sobre estimación o proyección
+nacimientos,provincia_madre,false,Etiqueta geográfica
+nacimientos,canton_madre,false,Etiqueta geográfica
+nacimientos,anio,false,Dimensión temporal
+nacimientos,sexo_nacido,false,Categoría de la observación
+nacimientos,nacidos_vivos,true,Conteo de nacidos vivos en grupos disjuntos
+nacimientos,estado_cifra,false,Metadato sobre cifras provisionales
+defunciones,provincia_residencia,false,Etiqueta geográfica
+defunciones,anio_ocurrencia,false,Dimensión temporal
+defunciones,defunciones,true,Conteo de fallecimientos en grupos disjuntos
+defunciones,poblacion_referencia,true,Conteo poblacional por provincia dentro de un mismo año
+defunciones,tasa_mortalidad,false,Una tasa agregada requiere recalcular con numerador y denominador
+defunciones,unidad_tasa,false,Unidad de una medida
