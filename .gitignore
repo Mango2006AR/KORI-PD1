@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+/datos/originales/
+/datos_reconstruidos/
+/resultados_locales.csv
+/conocimiento.db
