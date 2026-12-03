@@ -1,0 +1,16 @@
+\begin{tikzpicture}[
+  >=Stealth,
+  modulo/.style={draw, rounded corners=1.5pt, align=center,
+    minimum height=10mm, minimum width=24mm, inner sep=3pt, font=\small},
+  nota/.style={align=center, font=\scriptsize}
+]
+\node[modulo] (ui) at (0,0) {Interfaz\\Tkinter};
+\node[modulo] (api) at (3.25,0) {API\\SWI-Prolog};
+\node[modulo] (logica) at (6.4,0) {Reglas y\\consultas};
+\node[modulo] (hechos) at (9.5,0.7) {Catálogo\\inicial};
+\node[modulo] (diario) at (9.5,-0.85) {Diario de\\aprendizaje};
+\draw[<->] (ui) -- node[nota,above] {JSON} (api);
+\draw[->] (api) -- (logica);
+\draw[->] (logica) -- (hechos);
+\draw[<->] (logica) -- (diario);
+\end{tikzpicture}
