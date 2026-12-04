@@ -16,7 +16,7 @@ La integración se verificó en Linux. En Windows, la comprobación inicial de T
 ## Instalar y abrir en Windows
 
 1. Instala Python 3.12 con **Tcl/Tk** y el iniciador **py**. Instala también SWI-Prolog 9.2.9 o usa una instalación que incluya los módulos estándar de SWI-Prolog.
-2. Descomprime el ZIP. Abre la carpeta interna `KORI_PD1`, donde está `app.py`. Escribe `powershell` en la barra de dirección del Explorador y pulsa Enter para abrir la terminal en esa carpeta.
+2. Clona el repositorio o descárgalo como ZIP y descomprímelo. En el Explorador, abre la carpeta donde está `app.py`, escribe `powershell` en la barra de dirección y pulsa Enter.
 3. Comprueba las instalaciones y cierra la ventana de diagnóstico de Tkinter cuando aparezca.
 
    ```powershell
@@ -97,7 +97,7 @@ py -3.12 datos/preparar.py --salida datos_reconstruidos
 
 ## Ejecutar las pruebas
 
-Desde la carpeta `KORI_PD1`:
+Abre PowerShell en la carpeta donde está `app.py` y ejecuta estos comandos.
 
 ```powershell
 py -3.12 pruebas/verificar.py
